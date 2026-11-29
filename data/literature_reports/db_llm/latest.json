@@ -16,31 +16,67 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-11-28",
+  "run_date": "2026-11-29",
   "scan_window": {
-    "start_date": "2026-11-21",
-    "end_date": "2026-11-28"
+    "start_date": "2026-11-22",
+    "end_date": "2026-11-29"
   },
   "summary": {
-    "openalex_works_fetched": 1143,
-    "watchlist_matches": 23,
-    "new_researchers_added": 1,
+    "openalex_works_fetched": 1118,
+    "watchlist_matches": 24,
+    "new_researchers_added": 6,
     "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
-    "papers_mapped_to_site_entries": 3,
-    "skipped_due_to_score": 927,
-    "skipped_due_to_venue": 32,
-    "skipped_due_to_focus": 161,
-    "skipped_due_to_institution": 20,
-    "skipped_due_to_role": 4
+    "papers_mapped_to_site_entries": 10,
+    "skipped_due_to_score": 858,
+    "skipped_due_to_venue": 30,
+    "skipped_due_to_focus": 206,
+    "skipped_due_to_institution": 14,
+    "skipped_due_to_role": 20
   },
   "new_researchers": [
     {
-      "name": "Yen-Chia Hsu",
-      "institution": "The University of Amsterdam",
+      "name": "Juliana Freire",
+      "institution": "New York University (NYU)",
+      "tags": [
+        "data-agents"
+      ]
+    },
+    {
+      "name": "Lin Ma",
+      "institution": "University of Michigan-Ann Arbor",
+      "tags": [
+        "RAG",
+        "LLM-DB"
+      ]
+    },
+    {
+      "name": "Guang Cheng",
+      "institution": "University of California, Los Angeles (UCLA)",
+      "tags": [
+        "table-QA"
+      ]
+    },
+    {
+      "name": "Yang Li",
+      "institution": "University of Hong Kong",
+      "tags": [
+        "LLM-DB"
+      ]
+    },
+    {
+      "name": "Yunfang Wu",
+      "institution": "Peking University",
       "tags": [
         "RAG"
+      ]
+    },
+    {
+      "name": "Jingbang Chen",
+      "institution": "University of Hong Kong",
+      "tags": [
+        "LLM-DB"
       ]
     }
   ],
@@ -51,71 +87,71 @@
       "venue": "arXiv",
       "tags": [],
       "relevance_score": 2,
-      "url": "https://doi.org/10.48550/arxiv.2611.33700",
+      "url": "https://arxiv.org/abs/2611.33700",
       "authors": [
         {
           "name": "Chao Chen",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Fuqi Lin",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Ze Chen",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Ziyan Liu",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Chen Li",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "姜海树",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Bo Xu",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Zihan Jiang",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Yue Wu",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Zheng Wang",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Kun Wang",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Zhihang Fu",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         },
         {
           "name": "Jieping Ye",
-          "affiliation": "",
+          "affiliation": "Alibaba Group (China)",
           "is_corresponding": false
         }
       ]
@@ -128,7 +164,7 @@
         "text-to-SQL"
       ],
       "relevance_score": 3,
-      "url": "https://doi.org/10.48550/arxiv.2611.34363",
+      "url": "https://arxiv.org/abs/2611.34363",
       "authors": [
         {
           "name": "Shreshth Rai",
@@ -137,12 +173,66 @@
         },
         {
           "name": "Rishii Kumar Singh",
-          "affiliation": "",
+          "affiliation": "Delhi Technological University",
           "is_corresponding": false
         },
         {
           "name": "Aksh Aggarwal",
-          "affiliation": "",
+          "affiliation": "Delhi Technological University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Data Agents Need a Map: Evolving, Demand-Driven Knowledge of Large Collections",
+      "publication_date": "2026-11-25",
+      "venue": "arXiv",
+      "tags": [
+        "data-agents"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.33763",
+      "authors": [
+        {
+          "name": "Christos Koutras",
+          "affiliation": "New York University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yurong Liu",
+          "affiliation": "New York University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Laura Haas",
+          "affiliation": "University of Massachusetts Amherst",
+          "is_corresponding": false
+        },
+        {
+          "name": "Juliana Freire",
+          "affiliation": "New York University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation",
+      "publication_date": "2026-11-25",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.34366",
+      "authors": [
+        {
+          "name": "Jiajun Hou",
+          "affiliation": "Chinese University of Hong Kong, Shenzhen",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jingbang Chen",
+          "affiliation": "Chinese University of Hong Kong, Shenzhen",
           "is_corresponding": false
         }
       ]
@@ -159,22 +249,22 @@
       "authors": [
         {
           "name": "Anahita Bolourani",
-          "affiliation": "",
+          "affiliation": "University of California, Los Angeles",
           "is_corresponding": false
         },
         {
           "name": "Xiaofeng Lin",
-          "affiliation": "",
+          "affiliation": "University of California, Los Angeles",
           "is_corresponding": false
         },
         {
           "name": "Tung Sum Thomas Kwok",
-          "affiliation": "",
+          "affiliation": "University of California, Los Angeles",
           "is_corresponding": false
         },
         {
           "name": "Guang Cheng",
-          "affiliation": "",
+          "affiliation": "University of California, Los Angeles",
           "is_corresponding": false
         }
       ]
@@ -191,22 +281,22 @@
       "authors": [
         {
           "name": "Jingcheng He",
-          "affiliation": "",
+          "affiliation": "Zhejiang University",
           "is_corresponding": false
         },
         {
           "name": "Zinan Zhao",
-          "affiliation": "",
+          "affiliation": "University of Michigan",
           "is_corresponding": false
         },
         {
           "name": "Wenguang Sun",
-          "affiliation": "",
+          "affiliation": "Zhejiang University",
           "is_corresponding": false
         },
         {
           "name": "Xintao Xia",
-          "affiliation": "",
+          "affiliation": "Center for Data Science , Zhejiang University ;",
           "is_corresponding": false
         }
       ]
@@ -355,7 +445,7 @@
       "authors": [
         {
           "name": "Hansi Zhang",
-          "affiliation": "Robert Bosch (China), Robert Bosch (Netherlands)",
+          "affiliation": "Robert Bosch GmbH Shanghai , China",
           "is_corresponding": false
         },
         {
@@ -365,7 +455,7 @@
         },
         {
           "name": "Wanlin Yang",
-          "affiliation": "Robert Bosch (China), Robert Bosch (Netherlands)",
+          "affiliation": "Robert Bosch GmbH Shanghai , China",
           "is_corresponding": false
         },
         {
@@ -488,27 +578,79 @@
       "authors": [
         {
           "name": "Lashimi Muraleedharan Nair",
-          "affiliation": "",
+          "affiliation": "Independent Researcher Bellevue , WA , USA",
           "is_corresponding": false
         },
         {
           "name": "Shiqi Huang",
-          "affiliation": "",
+          "affiliation": "Independent Researcher Bellevue , WA , USA",
           "is_corresponding": false
         },
         {
           "name": "Fangyu Lo",
-          "affiliation": "",
+          "affiliation": "Independent Researcher Bellevue , WA , USA",
           "is_corresponding": false
         },
         {
           "name": "Yihua Xu",
-          "affiliation": "",
+          "affiliation": "Independent Researcher San Jose , CA , USA",
           "is_corresponding": false
         },
         {
           "name": "Dingyan Shang",
-          "affiliation": "",
+          "affiliation": "Independent Researcher Frisco , TX , USA",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect",
+      "publication_date": "2026-11-23",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.30181",
+      "authors": [
+        {
+          "name": "Chenming Tang",
+          "affiliation": "Peking University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Haolin Li",
+          "affiliation": "Peking University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yiran Li",
+          "affiliation": "Peking University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zixian Yang",
+          "affiliation": "Peking University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lizhu Zhai",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rui Sun",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qizhou Huang",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yunfang Wu",
+          "affiliation": "Peking University",
           "is_corresponding": false
         }
       ]
@@ -526,27 +668,27 @@
       "authors": [
         {
           "name": "Donna Pham",
-          "affiliation": "",
+          "affiliation": "University of Michigan",
           "is_corresponding": false
         },
         {
           "name": "Zhongwei Xu",
-          "affiliation": "",
+          "affiliation": "University of Michigan",
           "is_corresponding": false
         },
         {
           "name": "Siyuan Dong",
-          "affiliation": "",
+          "affiliation": "University of Michigan",
           "is_corresponding": false
         },
         {
           "name": "Haotian Gong",
-          "affiliation": "",
+          "affiliation": "University of Michigan",
           "is_corresponding": false
         },
         {
           "name": "Lin Ma",
-          "affiliation": "",
+          "affiliation": "University of Michigan",
           "is_corresponding": false
         }
       ]
@@ -600,12 +742,12 @@
         },
         {
           "name": "Bhaskarjit Sarmah",
-          "affiliation": "",
+          "affiliation": "Domyn New Delhi , India",
           "is_corresponding": false
         },
         {
           "name": "Stefano Pasquali",
-          "affiliation": "",
+          "affiliation": "Domyn New York , USA",
           "is_corresponding": false
         }
       ]
@@ -622,7 +764,7 @@
       "authors": [
         {
           "name": "Anping Zhang",
-          "affiliation": "",
+          "affiliation": "Tsinghua University",
           "is_corresponding": false
         },
         {
@@ -632,7 +774,7 @@
         },
         {
           "name": "Yi Liu",
-          "affiliation": "",
+          "affiliation": "Chinese University of Hong Kong, Shenzhen",
           "is_corresponding": false
         },
         {
@@ -647,7 +789,7 @@
         },
         {
           "name": "Yang Li",
-          "affiliation": "",
+          "affiliation": "Chinese University of Hong Kong, Shenzhen",
           "is_corresponding": false
         }
       ]
@@ -728,12 +870,12 @@
       "authors": [
         {
           "name": "Artem Trofimov",
-          "affiliation": "",
+          "affiliation": "AVIV Group Berlin , Germany",
           "is_corresponding": false
         },
         {
           "name": "Boris Novikov",
-          "affiliation": "",
+          "affiliation": "Independent Researcher Helsinki , Finland",
           "is_corresponding": false
         }
       ]
@@ -777,50 +919,6 @@
           "name": "Wenjian Lu",
           "affiliation": "Chinese Academy of Sciences, Institute of Solid State Physics",
           "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "Mind the Trap As LLMs Guess the Data Model: Grain-Aware Guards Against Fan-out in Text-to-SQL and Its Benchmarks",
-      "publication_date": "2026-11-21",
-      "venue": "arXiv",
-      "tags": [
-        "text-to-SQL"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2611.29009",
-      "authors": [
-        {
-          "name": "Ahmed M. Mahran",
-          "affiliation": "",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "Beyond Single-Turn Privacy: Training-Data Leakage in Conversational RAG",
-      "publication_date": "2026-11-21",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2611.28748",
-      "authors": [
-        {
-          "name": "Syed Khaderi",
-          "affiliation": "University of Doha for Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Karima Makhlouf",
-          "affiliation": "University of Doha for Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sami Zhioua",
-          "affiliation": "University of Doha for Science and Technology",
-          "is_corresponding": false
         }
       ]
     }
