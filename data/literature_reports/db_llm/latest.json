@@ -16,71 +16,69 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-11-29",
+  "run_date": "2026-11-30",
   "scan_window": {
-    "start_date": "2026-11-22",
-    "end_date": "2026-11-29"
+    "start_date": "2026-11-23",
+    "end_date": "2026-11-30"
   },
   "summary": {
-    "openalex_works_fetched": 1118,
+    "openalex_works_fetched": 1137,
     "watchlist_matches": 24,
-    "new_researchers_added": 6,
+    "new_researchers_added": 1,
     "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
     "papers_mapped_to_site_entries": 10,
-    "skipped_due_to_score": 858,
-    "skipped_due_to_venue": 30,
-    "skipped_due_to_focus": 206,
+    "skipped_due_to_score": 904,
+    "skipped_due_to_venue": 35,
+    "skipped_due_to_focus": 174,
     "skipped_due_to_institution": 14,
-    "skipped_due_to_role": 20
+    "skipped_due_to_role": 19
   },
   "new_researchers": [
     {
-      "name": "Juliana Freire",
-      "institution": "New York University (NYU)",
-      "tags": [
-        "data-agents"
-      ]
-    },
-    {
-      "name": "Lin Ma",
-      "institution": "University of Michigan-Ann Arbor",
-      "tags": [
-        "RAG",
-        "LLM-DB"
-      ]
-    },
-    {
-      "name": "Guang Cheng",
-      "institution": "University of California, Los Angeles (UCLA)",
-      "tags": [
-        "table-QA"
-      ]
-    },
-    {
-      "name": "Yang Li",
-      "institution": "University of Hong Kong",
-      "tags": [
-        "LLM-DB"
-      ]
-    },
-    {
-      "name": "Yunfang Wu",
-      "institution": "Peking University",
-      "tags": [
-        "RAG"
-      ]
-    },
-    {
-      "name": "Jingbang Chen",
-      "institution": "University of Hong Kong",
+      "name": "Xintao Xia",
+      "institution": "Zhejiang University",
       "tags": [
         "LLM-DB"
       ]
     }
   ],
   "papers": [
+    {
+      "title": "Task Verifiability and the Labor Market Impact of Artificial Intelligence",
+      "publication_date": "2026-11-28",
+      "venue": "SocArXiv (OSF Preprints)",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.31235/osf.io/3jwvu",
+      "authors": [
+        {
+          "name": "Yu Zhang",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Task Verifiability and the Labor Market Impact of Artificial Intelligence",
+      "publication_date": "2026-11-28",
+      "venue": "SocArXiv (OSF Preprints)",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.31235/osf.io/3jwvu_v1",
+      "authors": [
+        {
+          "name": "Yu Zhang",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
     {
       "title": "Sports Agent: A Self-Evolving System for Conversational Data Analytics",
       "publication_date": "2026-11-25",
@@ -296,7 +294,7 @@
         },
         {
           "name": "Xintao Xia",
-          "affiliation": "Center for Data Science , Zhejiang University ;",
+          "affiliation": "Zhejiang University",
           "is_corresponding": false
         }
       ]
@@ -877,48 +875,6 @@
           "name": "Boris Novikov",
           "affiliation": "Independent Researcher Helsinki , Finland",
           "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification",
-      "publication_date": "2026-11-22",
-      "venue": "arXiv",
-      "tags": [],
-      "relevance_score": 2,
-      "url": "https://arxiv.org/abs/2611.29690",
-      "authors": [
-        {
-          "name": "Kiana Taktehrani",
-          "affiliation": "Concordia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Maryam Hosseini",
-          "affiliation": "Concordia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Arash Mohammadi",
-          "affiliation": "Concordia University",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Auditing a superconducting database built by a large language model",
-      "publication_date": "2026-11-22",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2611.29445",
-      "authors": [
-        {
-          "name": "Wenjian Lu",
-          "affiliation": "Chinese Academy of Sciences, Institute of Solid State Physics",
-          "is_corresponding": true
         }
       ]
     }
