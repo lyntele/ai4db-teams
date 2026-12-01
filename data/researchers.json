@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.1",
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-01"
   },
   "researchers": [
     {
@@ -1782,6 +1782,18 @@
           "position": "Researcher",
           "homepage": "",
           "notes": "由 1 篇相关论文作者回填，示例论文：\"DataClawEval: A Benchmark for Data Engineering Agents in Real Industrial Harness\" (arXiv (Cornell University))。"
+        },
+        {
+          "name": "Debin Meng",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"DataClawEval: A Benchmark for Data Engineering Agents in Real Industrial Harness\" (arXiv)。"
+        },
+        {
+          "name": "Tengyue Xu",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"DataClawEval: A Benchmark for Data Engineering Agents in Real Industrial Harness\" (arXiv)。"
         }
       ],
       "currently_taking_students": false,
@@ -1791,7 +1803,7 @@
       "contact_history": [],
       "notes": "腾讯 AI Lab 旧 NLP 入口已失效，成员优先按近年相关论文的 Tencent AI Lab 作者回填。",
       "added_date": "2026-03-24",
-      "last_updated": "2026-08-22"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "uid-049",
@@ -2019,6 +2031,12 @@
           "position": "Researcher",
           "homepage": "",
           "notes": "由 1 篇相关论文作者回填，示例论文：\"Schema-Free Text-to-SQL: Learning Enterprise Database Structure from Query Logs\" (arXiv (Cornell University))。"
+        },
+        {
+          "name": "Prajit Reddy Muppidi",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"Schema-Free Text-to-SQL: Learning Enterprise Database Structure from Query Logs\" (arXiv)。"
         }
       ],
       "currently_taking_students": false,
@@ -2028,7 +2046,7 @@
       "contact_history": [],
       "notes": "Amazon Web Services / Amazon Science 的 Text-to-SQL 团队，成员按 AgentSM 与 SQLENS 论文补齐。",
       "added_date": "2026-03-24",
-      "last_updated": "2026-10-31"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "uid-055",
@@ -2244,7 +2262,7 @@
       "contact_history": [],
       "notes": "Microsoft Research Redmond NL2SQL 方向。",
       "added_date": "2026-03-24",
-      "last_updated": "2026-10-30",
+      "last_updated": "2026-12-01",
       "members": [
         {
           "name": "Qian Liu",
@@ -2437,6 +2455,12 @@
           "position": "Researcher",
           "homepage": "",
           "notes": "由 1 篇相关论文作者回填，示例论文：\"HealthAgentBench: A Unified Benchmark Suite of Realistic Agentic Healthcare Environments for Challenging Frontier AI Agents\" (arXiv (Cornell University))。"
+        },
+        {
+          "name": "Juan Manuel Zambrano Chaves",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"HealthAgentBench: A Unified Benchmark Suite of Realistic Agentic Healthcare Environments for Challenging Frontier AI Agents\" (arXiv)。"
         }
       ]
     },
@@ -33205,6 +33229,11 @@
           "title": "Eternal Sunshine of the Spotless Mind: Systematically Erasing LLM's Memories",
           "venue": "arXiv (Cornell University)",
           "url": "https://arxiv.org/abs/2609.36414"
+        },
+        {
+          "title": "ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35595"
         }
       ],
       "research_group_url": "",
@@ -33215,7 +33244,7 @@
       "contact_history": [],
       "notes": "Auto-discovered from QS #19 school University of Melbourne via arXiv (Cornell University) paper \"Eternal Sunshine of the Spotless Mind: Systematically Erasing LLM's Memories\". Please verify homepage and student availability manually.",
       "added_date": "2026-10-05",
-      "last_updated": "2026-10-05"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "uid-896",
@@ -35720,6 +35749,117 @@
       "notes": "Auto-discovered from QS #49 school Zhejiang University via arXiv paper \"Simultaneous Inference for Watermark Proportions in LLM-Generated Text\". Please verify homepage and student availability manually.",
       "added_date": "2026-11-30",
       "last_updated": "2026-11-30"
+    },
+    {
+      "id": "uid-962",
+      "name": "Jan-Christoph Kalo",
+      "type": "faculty",
+      "institution": "QS_UniversityAmsterdam_3",
+      "institution_display_name": "The University of Amsterdam",
+      "institution_qs_rank": 53,
+      "department": "",
+      "country": "Netherlands",
+      "region": "Europe",
+      "position": "",
+      "research_focus": [
+        "text-to-SQL",
+        "knowledge-graph"
+      ],
+      "tags": [
+        "text-to-SQL",
+        "knowledge-graph"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "A Text-to-SQL Benchmark for Official Statistics",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.32646"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #53 school The University of Amsterdam via arXiv paper \"A Text-to-SQL Benchmark for Official Statistics\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-01",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "id": "uid-963",
+      "name": "Yun-Nung Chen",
+      "type": "faculty",
+      "institution": "QS_NationalTaiwanUniversityNtu_3",
+      "institution_display_name": "National Taiwan University (NTU)",
+      "institution_qs_rank": 63,
+      "department": "",
+      "country": "Taiwan",
+      "region": "Asia",
+      "position": "",
+      "research_focus": [
+        "table-QA"
+      ],
+      "tags": [
+        "table-QA"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.36856"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #63 school National Taiwan University (NTU) via arXiv paper \"OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-01",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "id": "uid-964",
+      "name": "Fynn Bachmann",
+      "type": "faculty",
+      "institution": "QS_UniversityZurichUzh_3",
+      "institution_display_name": "University of Zurich (UZH)",
+      "institution_qs_rank": 100,
+      "department": "",
+      "country": "Switzerland",
+      "region": "Europe",
+      "position": "",
+      "research_focus": [
+        "database systems"
+      ],
+      "tags": [],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2611.37484"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #100 school University of Zurich (UZH) via arXiv paper \"Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-01",
+      "last_updated": "2026-12-01"
     }
   ]
 }
