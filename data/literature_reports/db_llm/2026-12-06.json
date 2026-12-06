@@ -1,0 +1,1681 @@
+{
+  "watchlist_id": "db_llm",
+  "watchlist_name": "DB + LLM",
+  "description": "Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.",
+  "search_terms": [
+    "text-to-sql",
+    "nl2sql",
+    "natural language to sql",
+    "sql generation language model",
+    "llm sql",
+    "sql agent",
+    "database llm",
+    "llm database",
+    "database agent",
+    "data agent sql",
+    "schema linking sql",
+    "rag sql"
+  ],
+  "run_date": "2026-12-06",
+  "scan_window": {
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06"
+  },
+  "summary": {
+    "openalex_works_fetched": 1355,
+    "watchlist_matches": 40,
+    "new_researchers_added": 1,
+    "existing_researchers_updated": 0,
+    "industrial_members_added": 0,
+    "industrial_members_updated": 0,
+    "papers_mapped_to_site_entries": 12,
+    "skipped_due_to_score": 1037,
+    "skipped_due_to_venue": 26,
+    "skipped_due_to_focus": 252,
+    "skipped_due_to_institution": 28,
+    "skipped_due_to_role": 30
+  },
+  "new_researchers": [
+    {
+      "name": "Qunhui Zhang",
+      "institution": "Shanghai Jiao Tong University",
+      "tags": [
+        "RAG"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.04866",
+      "authors": [
+        {
+          "name": "Yuze Gao",
+          "affiliation": "Independent Researcher , Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yu Yuan",
+          "affiliation": "Shanghai Maritime University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.05176",
+      "authors": [
+        {
+          "name": "Jaeyun Park",
+          "affiliation": "Kyung Hee University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yongbin Choi",
+          "affiliation": "Kyung Hee University",
+          "is_corresponding": false
+        },
+        {
+          "name": "최동희",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mujeen Sung",
+          "affiliation": "Kyung Hee University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.05260",
+      "authors": [
+        {
+          "name": "Wanting Li",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hengze Lu",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zixin Wei",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shanghao Liu",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yongjun He",
+          "affiliation": "ETH Zurich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenqi Jiang",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Resource Utilisation and Optimization for Sustainable Computing",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.06143",
+      "authors": [
+        {
+          "name": "Mayank Patel",
+          "affiliation": "Manipal Academy of Higher Education, Dhirubhai Ambani University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Minal Bhise",
+          "affiliation": "Dhirubhai Ambani University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.05509",
+      "authors": [
+        {
+          "name": "Zhangming Niu",
+          "affiliation": "University of Cambridge, Bridge University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Li Fu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xianglu Xiao",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenfan Wu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shenglong Deng",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ruixue Ai",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaofeng Wang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinyue Zhang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jieen Deng",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nan Yang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yingying Fang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lingkang Kong",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yehani Wedatilake",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Geir Selbæk",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Leiv Otto Watne",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "David Chaim Rubinsztein",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Evandro Fei Fang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Guang Yang",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.05131",
+      "authors": [
+        {
+          "name": "Xiarun Chen",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiaxing Xu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chenhui Cui",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chunrong Fang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenjun Wu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Weiping Wen",
+          "affiliation": "JIAXING XU * ,",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tao Li",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rubing Huang",
+          "affiliation": "JIAXING XU * ,",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tsong Yueh Chen",
+          "affiliation": "Swinburne University of Technology",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.04826",
+      "authors": [
+        {
+          "name": "Lam Nguyen Tran Thanh",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.05414",
+      "authors": [
+        {
+          "name": "Qunhui Zhang",
+          "affiliation": "Shanghai Jiao Tong University",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration",
+      "publication_date": "2026-12-02",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.04670",
+      "authors": [
+        {
+          "name": "Prasad Manda",
+          "affiliation": "Independent Researcher United States",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sharath Chandra Kampili",
+          "affiliation": "Independent Researcher United States",
+          "is_corresponding": false
+        },
+        {
+          "name": "Pramod Begur Nagaraj",
+          "affiliation": "Independent Researcher United States",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "publication_date": "2026-12-02",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.04571",
+      "authors": [
+        {
+          "name": "Tianhao Wang",
+          "affiliation": "The University of Texas at Dallas",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuzhe Ou",
+          "affiliation": "The University of Texas at Dallas",
+          "is_corresponding": false
+        },
+        {
+          "name": "Feng Chen",
+          "affiliation": "The University of Texas at Dallas",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models",
+      "publication_date": "2026-12-02",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.04539",
+      "authors": [
+        {
+          "name": "Hassan Kandil",
+          "affiliation": "University College London",
+          "is_corresponding": false
+        },
+        {
+          "name": "Carol Hanna",
+          "affiliation": "University of Edinburgh",
+          "is_corresponding": false
+        },
+        {
+          "name": "Justyna Petke",
+          "affiliation": "University College London",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays",
+      "publication_date": "2026-12-02",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.02918",
+      "authors": [
+        {
+          "name": "Zhengle Wang",
+          "affiliation": "Purdue University West Lafayette",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hanxu Yan",
+          "affiliation": "Purdue University West Lafayette",
+          "is_corresponding": false
+        },
+        {
+          "name": "Weizheng Wang",
+          "affiliation": "Purdue University West Lafayette",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kyoungmin Kim",
+          "affiliation": "Korea Advanced Institute of Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Fuheng Zhao",
+          "affiliation": "University of Utah",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chunwei Liu",
+          "affiliation": "Purdue University West Lafayette",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging",
+      "publication_date": "2026-12-02",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.04074",
+      "authors": [
+        {
+          "name": "Yuanyi Wang",
+          "affiliation": "Hong Kong Polytechnic University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Guanghao Zhu",
+          "affiliation": "Hong Kong Polytechnic University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yanggan Gu",
+          "affiliation": "Hong Kong Polytechnic University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Su Lu",
+          "affiliation": "Hong Kong Polytechnic University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yifan Yang",
+          "affiliation": "Hong Kong Polytechnic University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xijun Xiang",
+          "affiliation": "InfiX . ai",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xuhuan Li",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kunxi Li",
+          "affiliation": "Zhejiang University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zihao Wang",
+          "affiliation": "Chinese University of Hong Kong",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhaoyi Yan",
+          "affiliation": "InfiX . ai",
+          "is_corresponding": false
+        },
+        {
+          "name": "Congkai Xie",
+          "affiliation": "InfiX . ai",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jianmin Wu",
+          "affiliation": "Hong Kong Polytechnic University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hongxia Yang",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "publication_date": "2026-12-02",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.04598",
+      "authors": [
+        {
+          "name": "Gardenia Liu",
+          "affiliation": "The Intelligence Company",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yi-Hao Peng",
+          "affiliation": "The Intelligence Company",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kamryn Ohly",
+          "affiliation": "The Intelligence Company",
+          "is_corresponding": false
+        },
+        {
+          "name": "Oliver Johansson",
+          "affiliation": "The Intelligence Company",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hileamlak Yitayew",
+          "affiliation": "The Intelligence Company",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jaden Zhang",
+          "affiliation": "The Intelligence Company",
+          "is_corresponding": false
+        },
+        {
+          "name": "Grace Li",
+          "affiliation": "The Intelligence Company",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.02678",
+      "authors": [
+        {
+          "name": "Devroop Kar",
+          "affiliation": "Rochester Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Travis Desell",
+          "affiliation": "Rochester Institute of Technology",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00801",
+      "authors": [
+        {
+          "name": "Wenyun Li",
+          "affiliation": "Harbin Institute of Technology, Peng Cheng Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Guiping Cao",
+          "affiliation": "Peng Cheng Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiangyuan Lan",
+          "affiliation": "Peng Cheng Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zheng Zhang",
+          "affiliation": "Harbin Institute of Technology, Peng Cheng Laboratory",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "SQL2SQLBench: A Benchmark for Database Dialect Translation",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00785",
+      "authors": [
+        {
+          "name": "Yuyang Gao",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhaoyan Sun",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Guoliang Li",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00859",
+      "authors": [
+        {
+          "name": "Qingyuan Zheng",
+          "affiliation": "Beijing University of Posts and Telecommunications",
+          "is_corresponding": false
+        },
+        {
+          "name": "Min Ren",
+          "affiliation": "Beijing University of Posts and Telecommunications, Beijing Academy of Artificial Intelligence",
+          "is_corresponding": false
+        },
+        {
+          "name": "Saihui Hou",
+          "affiliation": "Beijing Normal University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Huijia Wu",
+          "affiliation": "Beijing University of Posts and Telecommunications",
+          "is_corresponding": false
+        },
+        {
+          "name": "Weidong Liu",
+          "affiliation": "Beijing University of Posts and Telecommunications, China Mobile Research Institute",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhaofeng He",
+          "affiliation": "Beijing University of Posts and Telecommunications, Beijing Academy of Artificial Intelligence",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Retrieval Fairness vs. Generation Fairness: An Analysis with Fair Ranking Data from NTCIR and TREC",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.01339",
+      "authors": [
+        {
+          "name": "Hanpei Fang",
+          "affiliation": "Waseda University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sijie Tao",
+          "affiliation": "Waseda University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tetsuya Sakai",
+          "affiliation": "Waseda University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "MedResearch: A Screening-Guided Agent for Medical Deep Research",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.01212",
+      "authors": [
+        {
+          "name": "Chunze Yang",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qidong Liu",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenjie Zhao",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiusong Ge",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Di Zhang",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiashuai Liu",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lei Wu",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Junbo Lu",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ni Zhang",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xian Wu",
+          "affiliation": "Tencent (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zeyu Gao",
+          "affiliation": "University of Cambridge",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chen Li",
+          "affiliation": "Xi'an Jiaotong University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.02668",
+      "authors": [
+        {
+          "name": "Rahad Arman Nabid",
+          "affiliation": "Temple University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jeni Sorathiya",
+          "affiliation": "Temple University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Stephen MacNeil",
+          "affiliation": "Temple University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.01462",
+      "authors": [
+        {
+          "name": "Leye Zhang",
+          "affiliation": "Nanjing Audit University Jinshen College",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shijiao Tang",
+          "affiliation": "Nanjing Audit University Jinshen College",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hongjun Zhang",
+          "affiliation": ". Wanshi Antecedence Digital Intelligence Traffic Technology Co., Ltd , Nanjing , 210016 , China",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL",
+        "data-agents"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.00941",
+      "authors": [
+        {
+          "name": "Yi-Wei Chen",
+          "affiliation": "Individual Researcher Seattle , WA",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiaqi Yin",
+          "affiliation": "Individual Researcher San Francisco , CA",
+          "is_corresponding": false
+        },
+        {
+          "name": "Meng-Lung Lee",
+          "affiliation": "Individual Researcher Seattle , WA",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiya Liu",
+          "affiliation": "Microsoft (United States)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.01881",
+      "authors": [
+        {
+          "name": "Dolly Sah",
+          "affiliation": "Georgia Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tanmay Sah",
+          "affiliation": "Georgia Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Harshul Jain",
+          "affiliation": "Georgia Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tanya Sah",
+          "affiliation": "Georgia Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Saroj Pradhan",
+          "affiliation": "Georgia Institute of Technology",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00949",
+      "authors": [
+        {
+          "name": "Oktie Hassanzadeh",
+          "affiliation": "IBM (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Long Vu",
+          "affiliation": "IBM (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dharmashankar Subramanian",
+          "affiliation": "IBM (United States)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.01313",
+      "authors": [
+        {
+          "name": "Xinyue Yang",
+          "affiliation": "Chinese Academy of Sciences, Institute of Software",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chaozheng Wang",
+          "affiliation": "Chinese University of Hong Kong",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chen Zheng",
+          "affiliation": "Chinese Academy of Sciences, Institute of Software",
+          "is_corresponding": false
+        },
+        {
+          "name": "Heng Zhang",
+          "affiliation": "Chinese Academy of Sciences, Institute of Software",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yanjun Wu",
+          "affiliation": "Chinese Academy of Sciences, Institute of Software",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "DecideSQL: Probabilistic Semantic Query Processing with Decision Models",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00962",
+      "authors": [
+        {
+          "name": "Oktie Hassanzadeh",
+          "affiliation": "IBM (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Long Vu",
+          "affiliation": "IBM (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dharmashankar Subramanian",
+          "affiliation": "IBM (United States)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.01976",
+      "authors": [
+        {
+          "name": "Nayoung Choi",
+          "affiliation": "Emory University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jonathan Zhang",
+          "affiliation": "Emory University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jinho D. Choi",
+          "affiliation": "Emory University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "A community framework for documenting, sharing, and reusing FAIR mapping specifications",
+      "publication_date": "2026-12-01",
+      "venue": "arXiv",
+      "tags": [
+        "data-integration"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.01680",
+      "authors": [
+        {
+          "name": "Joonas Kesäniemi",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Damien Goutte-Gattat",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Charles Tapley Hoyt",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tristan K. Kuehn",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Philip Strömert",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lars Vogt",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sophie Aubin",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Roman Baum",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Anita R. Caron",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Alexander Davydov",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "John Graybeal",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sveinung Gundersen",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Melissa A Haendel",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Henriette Harmse",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Emily Hartley",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sven Hertling",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Clair Kronk",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yann Le Franc",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Liise Lehtsalu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Huanyu Li",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Thomas Liener",
+          "affiliation": "Digital Research Alliance of Canada, RWTH Aachen University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shlomi Linoy",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Barbara Magagna",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Julie A. McMurry",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gwen Moncoiffé",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sierra Moxon",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ulrik Stervbo",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Simon Stier",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jakob Voß",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lesley Wyborn",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Asiyah Yu Lin",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nicolas Matentzoglu",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "What Does Tool Ablation Measure? A Text-to-SQL Agent Study",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.41327",
+      "authors": [
+        {
+          "name": "Saksonita Khoeurn",
+          "affiliation": "Chungbuk National University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ha Jeong Kim",
+          "affiliation": "Chungbuk National University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yeji Yoon",
+          "affiliation": "Chungbuk National University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sereiwathna Ros",
+          "affiliation": "Chungbuk National University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2611.41223",
+      "authors": [
+        {
+          "name": "Yannis Tzitzikas",
+          "affiliation": "University of Crete, FORTH Institute of Computer Science",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nikos Ntarmos",
+          "affiliation": "Huawei Technologies (United Kingdom)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nick Bassiliades",
+          "affiliation": "Aristotle University of Thessaloniki",
+          "is_corresponding": false
+        },
+        {
+          "name": "Diego Calvanese",
+          "affiliation": "Free University of Bozen-Bolzano",
+          "is_corresponding": false
+        },
+        {
+          "name": "Georgios Chalkiadakis",
+          "affiliation": "Technical University of Crete",
+          "is_corresponding": false
+        },
+        {
+          "name": "Diego Collarana",
+          "affiliation": "Fraunhofer Institute for Applied Information Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Claudia d’Amato",
+          "affiliation": "University of Bari Aldo Moro",
+          "is_corresponding": false
+        },
+        {
+          "name": "Martin Doerr",
+          "affiliation": "FORTH Institute of Computer Science, Foundation for Research and Technology Hellas",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yannis Ioannidis",
+          "affiliation": "National and Kapodistrian University of Athens",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shangling Jui",
+          "affiliation": "Huawei Technologies (France)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Arijit Khan",
+          "affiliation": "Aalborg University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kostas Magoutis",
+          "affiliation": "University of Crete, FORTH Institute of Computer Science",
+          "is_corresponding": false
+        },
+        {
+          "name": "Γεώργιος Παλιούρας",
+          "affiliation": "National Centre of Scientific Research \"Demokritos\"",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jeff Z. Pan",
+          "affiliation": "Huawei Technologies (United Kingdom)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ioannis Pitas",
+          "affiliation": "Aristotle University of Thessaloniki",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dimitris Plexousakis",
+          "affiliation": "University of Crete, FORTH Institute of Computer Science",
+          "is_corresponding": false
+        },
+        {
+          "name": "Joseph Sifakis",
+          "affiliation": "Verimag, Université Grenoble Alpes",
+          "is_corresponding": false
+        },
+        {
+          "name": "Grigoris Tsagkatakis",
+          "affiliation": "University of Crete, FORTH Institute of Computer Science",
+          "is_corresponding": false
+        },
+        {
+          "name": "Grigoris Tsoumakas",
+          "affiliation": "Aristotle University of Thessaloniki",
+          "is_corresponding": false
+        },
+        {
+          "name": "Panos Vassiliadis",
+          "affiliation": "University of Ioannina",
+          "is_corresponding": false
+        },
+        {
+          "name": "Bo Zhao",
+          "affiliation": "Aalto University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00337",
+      "authors": [
+        {
+          "name": "Osamah Abduljalil",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hessah Alfurih",
+          "affiliation": "Cardiff University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Waad Alhoshan",
+          "affiliation": "Imam Mohammad ibn Saud Islamic University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Molecular Strings for LLM Reasoning: Unit-Query Alignment and Representational Locality as Design Principles",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2611.40429",
+      "authors": [
+        {
+          "name": "Gunwook Nam",
+          "affiliation": "Seoul National University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gaeun Sun",
+          "affiliation": "Seoul National University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yousung Jung",
+          "affiliation": "Seoul National University, Institute of Engineering Research",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.41192",
+      "authors": [
+        {
+          "name": "Raghav Mittal",
+          "affiliation": "The University of Texas at Arlington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Minghao Li",
+          "affiliation": "University of Toronto",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nick Koudas",
+          "affiliation": "University of Toronto",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gautam Das",
+          "affiliation": "The University of Texas at Arlington",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.40962",
+      "authors": [
+        {
+          "name": "Liu Hanzuo",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kaicheng Yang",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Junfeng Tian",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Defeng Zhou",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhihan Shan",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xianglong Yan",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yibai Chen",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xin Yan",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenyi Li",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chunyu Liu",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yizhe Chi",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yong Yan",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Youjie Zheng",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zheng Jiang",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Calvin Xiao",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kaisen Yang",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Huan-ang Gao",
+          "affiliation": "Tsinghua University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.41367",
+      "authors": [
+        {
+          "name": "Alaa Zahweh",
+          "affiliation": "Lebanese University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hadi Hasan",
+          "affiliation": "American University of Beirut",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ali Chehab",
+          "affiliation": "American University of Beirut",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Beyond Global Top-k: Certified Soft Aggregation over Semantic Facets",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00507",
+      "authors": [
+        {
+          "name": "Jiacheng Ding",
+          "affiliation": "University of Memphis",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaofei Zhang",
+          "affiliation": "University of Memphis",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "BECOS: Consolidating Session Evidence for Coding Teams",
+      "publication_date": "2026-11-30",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.40983",
+      "authors": [
+        {
+          "name": "Nikhil Kumar Jha",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Amitoj Cheema",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Provenance Laundering in AI-to-AI Information Circulation",
+      "publication_date": "2026-11-29",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.00061",
+      "authors": [
+        {
+          "name": "Kazumasa Omote",
+          "affiliation": "University of Tsukuba",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Optimization of Material Selection for Modular Buildings",
+      "publication_date": "2026-11-29",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2611.39895",
+      "authors": [
+        {
+          "name": "Marcin Anholcer",
+          "affiliation": "Poznań University of Economics and Business",
+          "is_corresponding": false
+        },
+        {
+          "name": "Monika Siewczyńska",
+          "affiliation": "Poznań University of Technology",
+          "is_corresponding": false
+        }
+      ]
+    }
+  ]
+}

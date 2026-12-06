@@ -16,38 +16,31 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-05",
+  "run_date": "2026-12-06",
   "scan_window": {
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-05"
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06"
   },
   "summary": {
-    "openalex_works_fetched": 1336,
-    "watchlist_matches": 42,
-    "new_researchers_added": 2,
-    "existing_researchers_updated": 1,
+    "openalex_works_fetched": 1355,
+    "watchlist_matches": 40,
+    "new_researchers_added": 1,
+    "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
-    "papers_mapped_to_site_entries": 11,
-    "skipped_due_to_score": 1021,
-    "skipped_due_to_venue": 19,
-    "skipped_due_to_focus": 254,
-    "skipped_due_to_institution": 31,
-    "skipped_due_to_role": 33
+    "papers_mapped_to_site_entries": 12,
+    "skipped_due_to_score": 1037,
+    "skipped_due_to_venue": 26,
+    "skipped_due_to_focus": 252,
+    "skipped_due_to_institution": 28,
+    "skipped_due_to_role": 30
   },
   "new_researchers": [
     {
-      "name": "Justyna Petke",
-      "institution": "UCL (University College London)",
+      "name": "Qunhui Zhang",
+      "institution": "Shanghai Jiao Tong University",
       "tags": [
-        "LLM-DB"
-      ]
-    },
-    {
-      "name": "Hakan Ferhatosmanoğlu",
-      "institution": "The University of Warwick",
-      "tags": [
-        "query-optimization"
+        "RAG"
       ]
     }
   ],
@@ -64,12 +57,12 @@
       "authors": [
         {
           "name": "Yuze Gao",
-          "affiliation": "",
+          "affiliation": "Independent Researcher , Singapore",
           "is_corresponding": false
         },
         {
           "name": "Yu Yuan",
-          "affiliation": "",
+          "affiliation": "Shanghai Maritime University",
           "is_corresponding": false
         }
       ]
@@ -123,7 +116,7 @@
         },
         {
           "name": "Hengze Lu",
-          "affiliation": "ETH Zurich",
+          "affiliation": "National University of Singapore",
           "is_corresponding": false
         },
         {
@@ -144,6 +137,131 @@
         {
           "name": "Wenqi Jiang",
           "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Resource Utilisation and Optimization for Sustainable Computing",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.06143",
+      "authors": [
+        {
+          "name": "Mayank Patel",
+          "affiliation": "Manipal Academy of Higher Education, Dhirubhai Ambani University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Minal Bhise",
+          "affiliation": "Dhirubhai Ambani University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.05509",
+      "authors": [
+        {
+          "name": "Zhangming Niu",
+          "affiliation": "University of Cambridge, Bridge University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Li Fu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xianglu Xiao",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenfan Wu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shenglong Deng",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ruixue Ai",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaofeng Wang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinyue Zhang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jieen Deng",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nan Yang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yingying Fang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lingkang Kong",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yehani Wedatilake",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Geir Selbæk",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Leiv Otto Watne",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "David Chaim Rubinsztein",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Evandro Fei Fang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Guang Yang",
+          "affiliation": "",
           "is_corresponding": false
         }
       ]
@@ -221,6 +339,23 @@
       ]
     },
     {
+      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+      "publication_date": "2026-12-03",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.05414",
+      "authors": [
+        {
+          "name": "Qunhui Zhang",
+          "affiliation": "Shanghai Jiao Tong University",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
       "title": "VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration",
       "publication_date": "2026-12-02",
       "venue": "arXiv",
@@ -257,44 +392,17 @@
       "authors": [
         {
           "name": "Tianhao Wang",
-          "affiliation": "",
+          "affiliation": "The University of Texas at Dallas",
           "is_corresponding": false
         },
         {
           "name": "Yuzhe Ou",
-          "affiliation": "",
+          "affiliation": "The University of Texas at Dallas",
           "is_corresponding": false
         },
         {
           "name": "Feng Chen",
-          "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "publication_date": "2026-12-02",
-      "venue": "arXiv",
-      "tags": [
-        "query-optimization"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.04567",
-      "authors": [
-        {
-          "name": "Xuefeng Xu",
-          "affiliation": "University of Warwick",
-          "is_corresponding": false
-        },
-        {
-          "name": "Graham Cormode",
-          "affiliation": "University of Oxford",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hakan Ferhatosmanoğlu",
-          "affiliation": "University of Warwick",
+          "affiliation": "The University of Texas at Dallas",
           "is_corresponding": false
         }
       ]
@@ -436,7 +544,7 @@
         },
         {
           "name": "Jianmin Wu",
-          "affiliation": "Hong Kong Polytechnic University, Artificial Intelligence Research Institute",
+          "affiliation": "Hong Kong Polytechnic University",
           "is_corresponding": false
         },
         {
@@ -1565,135 +1673,6 @@
         {
           "name": "Monika Siewczyńska",
           "affiliation": "Poznań University of Technology",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Task Verifiability and the Labor Market Impact of Artificial Intelligence",
-      "publication_date": "2026-11-28",
-      "venue": "SocArXiv (OSF Preprints)",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://doi.org/10.31235/osf.io/3jwvu",
-      "authors": [
-        {
-          "name": "Yu Zhang",
-          "affiliation": "",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "Task Verifiability and the Labor Market Impact of Artificial Intelligence",
-      "publication_date": "2026-11-28",
-      "venue": "SocArXiv (OSF Preprints)",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://doi.org/10.31235/osf.io/3jwvu_v1",
-      "authors": [
-        {
-          "name": "Yu Zhang",
-          "affiliation": "",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "RoTA: Role-Preserving Table Alignment for Frozen LLMs",
-      "publication_date": "2026-11-28",
-      "venue": "arXiv",
-      "tags": [
-        "table-QA"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2611.38663",
-      "authors": [
-        {
-          "name": "Zixuan Zeng",
-          "affiliation": "Guangdong University of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Chenjie Qiu",
-          "affiliation": "Guangdong University of Technology, Singapore Management University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yuyan Wang",
-          "affiliation": "Guangdong University of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Zijian Li",
-          "affiliation": "Mohamed bin Zayed University of Artificial Intelligence, Carnegie Mellon University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Ruichu Cai",
-          "affiliation": "Guangdong University of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Boyan Xu",
-          "affiliation": "Guangdong University of Technology",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "MAP-Bench: Benchmarking Cross-Model Analytical Pipelines in Multi-Model Database Systems",
-      "publication_date": "2026-11-28",
-      "venue": "arXiv",
-      "tags": [
-        "RAG",
-        "LLM-DB"
-      ],
-      "relevance_score": 4,
-      "url": "https://arxiv.org/abs/2611.38913",
-      "authors": [
-        {
-          "name": "Yuhan He",
-          "affiliation": "Northeastern University",
-          "is_corresponding": false
-        },
-        {
-          "name": "聂铁铮",
-          "affiliation": "Northeastern University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Zihao Wen",
-          "affiliation": "Northeastern University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Zhenyu Gou",
-          "affiliation": "Northeastern University",
-          "is_corresponding": false
-        },
-        {
-          "name": "申德荣",
-          "affiliation": "Northeastern University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yue Kou",
-          "affiliation": "Northeastern University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sheng Wang",
-          "affiliation": "Wuhan University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jiaheng Lu",
-          "affiliation": "University of Helsinki",
           "is_corresponding": false
         }
       ]
