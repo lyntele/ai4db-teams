@@ -16,34 +16,26 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-06",
+  "run_date": "2026-12-07",
   "scan_window": {
-    "start_date": "2026-11-29",
-    "end_date": "2026-12-06"
+    "start_date": "2026-11-30",
+    "end_date": "2026-12-07"
   },
   "summary": {
-    "openalex_works_fetched": 1355,
-    "watchlist_matches": 40,
-    "new_researchers_added": 1,
+    "openalex_works_fetched": 1360,
+    "watchlist_matches": 38,
+    "new_researchers_added": 0,
     "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
     "papers_mapped_to_site_entries": 12,
-    "skipped_due_to_score": 1037,
-    "skipped_due_to_venue": 26,
-    "skipped_due_to_focus": 252,
-    "skipped_due_to_institution": 28,
+    "skipped_due_to_score": 1068,
+    "skipped_due_to_venue": 28,
+    "skipped_due_to_focus": 226,
+    "skipped_due_to_institution": 26,
     "skipped_due_to_role": 30
   },
-  "new_researchers": [
-    {
-      "name": "Qunhui Zhang",
-      "institution": "Shanghai Jiao Tong University",
-      "tags": [
-        "RAG"
-      ]
-    }
-  ],
+  "new_researchers": [],
   "papers": [
     {
       "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
@@ -176,7 +168,7 @@
       "authors": [
         {
           "name": "Zhangming Niu",
-          "affiliation": "University of Cambridge, Bridge University",
+          "affiliation": "University of Cambridge",
           "is_corresponding": false
         },
         {
@@ -1220,7 +1212,7 @@
           "is_corresponding": false
         },
         {
-          "name": "Lesley Wyborn",
+          "name": "Lesley A. I. Wyborn",
           "affiliation": "",
           "is_corresponding": false
         },
@@ -1634,45 +1626,6 @@
         {
           "name": "Amitoj Cheema",
           "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Provenance Laundering in AI-to-AI Information Circulation",
-      "publication_date": "2026-11-29",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.00061",
-      "authors": [
-        {
-          "name": "Kazumasa Omote",
-          "affiliation": "University of Tsukuba",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "Optimization of Material Selection for Modular Buildings",
-      "publication_date": "2026-11-29",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2611.39895",
-      "authors": [
-        {
-          "name": "Marcin Anholcer",
-          "affiliation": "Poznań University of Economics and Business",
-          "is_corresponding": false
-        },
-        {
-          "name": "Monika Siewczyńska",
-          "affiliation": "Poznań University of Technology",
           "is_corresponding": false
         }
       ]

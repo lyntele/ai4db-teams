@@ -1,28 +1,24 @@
 # DB + LLM Daily Literature Watch
 
-- Run date: 2026-12-06
-- Scan window: 2026-11-29 to 2026-12-06
+- Run date: 2026-12-07
+- Scan window: 2026-11-30 to 2026-12-07
 - Watchlist id: `db_llm`
 - Scope: Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.
 
 ## Summary
 
-- OpenAlex works fetched: 1355
-- Works matching this watchlist: 40
-- New researchers added to site: 1
+- OpenAlex works fetched: 1360
+- Works matching this watchlist: 38
+- New researchers added to site: 0
 - Existing researchers updated: 0
 - Industrial team members added: 0
 - Industrial team members updated: 0
 - Papers that mapped to site entries: 12
-- Skipped by relevance score: 1037
-- Skipped by venue: 26
-- Skipped by DB+LLM focus filter: 252
-- Skipped by institution matching: 28
+- Skipped by relevance score: 1068
+- Skipped by venue: 28
+- Skipped by DB+LLM focus filter: 226
+- Skipped by institution matching: 26
 - Skipped by author-role guardrail: 30
-
-## Newly Added Researchers
-
-- Qunhui Zhang (Shanghai Jiao Tong University)
 
 ## Matched Papers
 
@@ -64,7 +60,7 @@
 - Tags: knowledge-graph, RAG
 - Relevance score: 4
 - URL: https://arxiv.org/abs/2612.05509
-- Authors: Zhangming Niu (University of Cambridge, Bridge University); Li Fu; Xianglu Xiao; Wenfan Wu; Shenglong Deng; Ruixue Ai; Xiaofeng Wang; Xinyue Zhang; Jieen Deng; Nan Yang; Yingying Fang; Lingkang Kong
+- Authors: Zhangming Niu (University of Cambridge); Li Fu; Xianglu Xiao; Wenfan Wu; Shenglong Deng; Ruixue Ai; Xiaofeng Wang; Xinyue Zhang; Jieen Deng; Nan Yang; Yingying Fang; Lingkang Kong
 
 ### 6. PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications
 - Publication date: 2026-12-03
@@ -186,4 +182,4 @@
 - URL: https://arxiv.org/abs/2612.01212
 - Authors: Chunze Yang (Xi'an Jiaotong University); Qidong Liu (Xi'an Jiaotong University); Wenjie Zhao (Xi'an Jiaotong University); Jiusong Ge (Xi'an Jiaotong University); Di Zhang (Xi'an Jiaotong University); Jiashuai Liu (Xi'an Jiaotong University); Lei Wu (Xi'an Jiaotong University); Junbo Lu (Xi'an Jiaotong University); Ni Zhang (Xi'an Jiaotong University); Xian Wu (Tencent (China)); Zeyu Gao (University of Cambridge); Chen Li (Xi'an Jiaotong University)
 
-_Omitted 20 additional matched papers from the markdown report to keep it readable._
+_Omitted 18 additional matched papers from the markdown report to keep it readable._
