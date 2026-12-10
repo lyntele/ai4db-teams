@@ -1,190 +1,193 @@
 # DB + LLM Daily Literature Watch
 
-- Run date: 2026-12-09
-- Scan window: 2026-12-02 to 2026-12-09
+- Run date: 2026-12-10
+- Scan window: 2026-12-03 to 2026-12-10
 - Watchlist id: `db_llm`
 - Scope: Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.
 
 ## Summary
 
-- OpenAlex works fetched: 1213
-- Works matching this watchlist: 26
-- New researchers added to site: 2
-- Existing researchers updated: 0
-- Industrial team members added: 1
+- OpenAlex works fetched: 1309
+- Works matching this watchlist: 43
+- New researchers added to site: 5
+- Existing researchers updated: 2
+- Industrial team members added: 0
 - Industrial team members updated: 0
-- Papers that mapped to site entries: 10
-- Skipped by relevance score: 937
-- Skipped by venue: 23
-- Skipped by DB+LLM focus filter: 227
-- Skipped by institution matching: 16
-- Skipped by author-role guardrail: 30
+- Papers that mapped to site entries: 14
+- Skipped by relevance score: 928
+- Skipped by venue: 27
+- Skipped by DB+LLM focus filter: 311
+- Skipped by institution matching: 29
+- Skipped by author-role guardrail: 26
 
 ## Newly Added Researchers
 
-- Hongxia Yang (The Hong Kong Polytechnic University)
-- Miao Liu (Tsinghua University)
+- Xinjun Yang (HKUST)
+- Eugene Wu (Columbia University)
+- Bo Li (UIUC)
+- Franco Pestilli (University of Texas at Austin)
+- Shi Wu (Zhejiang University)
 
 ## Matched Papers
 
-### 1. Post-Quantum Encrypted Databases: The Case for Horizon-Partitioned Secure Data Management
+### 1. Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs
+- Publication date: 2026-12-09
+- Venue: arXiv
+- Tags: none
+- Relevance score: 2
+- URL: https://arxiv.org/abs/2612.14499
+- Authors: Dongyu Liu (University of California, Davis); Yueqiao Chen (University of California, Davis)
+
+### 2. FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL
+- Publication date: 2026-12-09
+- Venue: arXiv
+- Tags: text-to-SQL
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.14463
+- Authors: Avinash Kumar Singh; Shikhar Dave. Bhaskarjit Sarmah; Stefano Pasquali (Domyn New York , NY , USA)
+
+### 3. BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection
+- Publication date: 2026-12-09
+- Venue: arXiv
+- Tags: RAG
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.14246
+- Authors: Xinlong Xu (Nanjing University of Information Science and Technology); Leiming Yan (Nanjing University of Information Science and Technology)
+
+### 4. A large language model mined database of defect levels in semiconductors
+- Publication date: 2026-12-09
+- Venue: arXiv
+- Tags: none
+- Relevance score: 2
+- URL: https://arxiv.org/abs/2612.14243
+- Authors: Md Habibur Rahman (Purdue University West Lafayette); Yi Yang (Purdue University West Lafayette); Arun Mannodi-Kanakkithodi (Purdue University West Lafayette)
+
+### 5. NeuroLens: An Evidence-Grounded, Self-Updating Retrieval-Augmented Generation Workbench for Parkinson's Disease Literature
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: RAG
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.12791
+- Authors: Harshit Kumar (Indian Institute of Science Education and Research Thiruvananthapuram); Saptarshi Bej (Indian Institute of Science Education and Research Thiruvananthapuram)
+
+### 6. LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: RAG
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.12564
+- Authors: 许楚宏 (Sofia University "St. Kliment Ohridski"); Bo Su (Indiana University); ZIyao Chen (University of California San Diego); Ruiyang Xu (Northeastern University); Shimeng Dai (Michigan State University); Xinyu Qiu (Northeastern University)
+
+### 7. Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: RAG
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.14093
+- Authors: Chandan Rajah
+
+### 8. DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: LLM-DB
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.14029
+- Authors: Yang Zhang (University of Illinois Urbana-Champaign); Chengquan Guo (University of Chicago); Qichang Liu (University of Illinois Urbana-Champaign); Bo Li (University of Illinois Urbana-Champaign)
+
+### 9. Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: LLM-DB
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.13280
+- Authors: Emily Cheyne
+
+### 10. Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: RAG
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.13965
+- Authors: Sanjali Yadav (University of Maryland, College Park); Udit Gupta (Cornell University); Tom Goldstein (University of Maryland, College Park); Bahar Asgari (University of Maryland, College Park)
+
+### 11. Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: RAG
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.13150
+- Authors: Yicheng Tao (Carnegie Mellon University); Jun Araki (Robert Bosch (United States)); Lukas Lange (Robert Bosch (United States))
+
+### 12. A standardized schema for automated meta-analysis of white-matter tracts literature
+- Publication date: 2026-12-08
+- Venue: arXiv
+- Tags: none
+- Relevance score: 2
+- URL: https://arxiv.org/abs/2612.13658
+- Authors: Stephen Kiilu (The University of Texas at Austin); Kimberly L. Ray (The University of Texas at Austin); Austin J. Leigh (The University of Texas at Austin); Franco Pestilli (The University of Texas at Austin)
+
+### 13. Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching
+- Publication date: 2026-12-07
+- Venue: arXiv
+- Tags: LLM-DB
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.10160
+- Authors: Zhipeng Xue (Tencent (China), Zhejiang University); Zhijie Liu; Zhipeng Gao (Zhejiang University); Yutian Tang (Zhejiang University); Ling Jiang (Zhejiang University); Sen Nie (Zhejiang University); Shi Wu (Zhejiang University)
+
+### 14. OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data
+- Publication date: 2026-12-07
+- Venue: arXiv
+- Tags: data-agents
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.10226
+- Authors: Yisen Gao (Hong Kong University of Science and Technology); Boyi Zhang (Hong Kong University of Science and Technology); Hong Ting Tsang (Hong Kong University of Science and Technology); Runyu Zhou (Hong Kong University of Science and Technology); Qiqi Wu (Hong Kong University of Science and Technology); Lijinfen Wan (Hong Kong University of Science and Technology); Qidi Kong (Hong Kong University of Science and Technology); Minho Joh (Hong Kong University of Science and Technology); Jinyu Wu (Hong Kong University of Science and Technology); Jiawei Zhou (Hong Kong University of Science and Technology); Haoyu Huang (Hong Kong University of Science and Technology); Zhongwei Xie (Hong Kong University of Science and Technology)
+
+### 15. Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL
+- Publication date: 2026-12-07
+- Venue: arXiv
+- Tags: text-to-SQL, LLM-DB
+- Relevance score: 4
+- URL: https://arxiv.org/abs/2612.11688
+- Authors: Arjun Rao; Nishant Gopinath
+
+### 16. CausalViT: A Native Causal Vision Encoder at Million-Token Scale
+- Publication date: 2026-12-07
+- Venue: arXiv
+- Tags: none
+- Relevance score: 2
+- URL: https://arxiv.org/abs/2612.11463
+- Authors: Muxi Diao; Lele Yang; Jiankang Chen; Bin Wen; Jiapeng Chen; Yulong Chen; Haonan Fan; Kaiyu Jiang; Yingxin Li; Changyi Liu; Xinwei Long; Na Nie
+
+### 17. Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes
+- Publication date: 2026-12-07
+- Venue: arXiv
+- Tags: text-to-SQL, data-agents
+- Relevance score: 4
+- URL: https://arxiv.org/abs/2612.10222
+- Authors: Bin Liu (ByteDance (China)); Yilei Wang (ByteDance (China)); Yifeng Lu (ByteDance (China)); Yingchao Li (ByteDance (China)); Xiaoyu Li (ByteDance (China)); Yuanpu Ding (ByteDance (China)); Jun Guo (ByteDance (China))
+
+### 18. Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance
+- Publication date: 2026-12-07
+- Venue: arXiv
+- Tags: LLM-DB
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.10717
+- Authors: Jiajun Zhu (Hong Kong University of Science and Technology); Tianzhen Wang (Hong Kong University of Science and Technology); Bin Wu (Hong Kong University of Science and Technology); Yin Li (Hong Kong University of Science and Technology); Yanbei Pang (Hong Kong University of Science and Technology); Yuling Cai (Hong Kong University of Science and Technology); Xueqiang Wu (Hong Kong University of Science and Technology); 陈龙玖 (Hong Kong University of Science and Technology); F. Zhou (Hong Kong University of Science and Technology); Wenchao Zhou (Hong Kong University of Science and Technology); Xinjun Yang (Hong Kong University of Science and Technology)
+
+### 19. VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies
 - Publication date: 2026-12-06
 - Venue: arXiv
 - Tags: LLM-DB
 - Relevance score: 3
-- URL: https://arxiv.org/abs/2612.09285
-- Authors: Shufan Zhang (University of Waterloo); Vishal Chakraborty (Hasso Plattner Institute); Xi He (University of Waterloo); Ashish Kundu (Cisco Systems (United States)); Ramana Rao Kompella (Cisco Systems (United States)); Sharad Mehrotra (University of California, Irvine); Nalini Venkatasubramanian (University of California, Irvine)
+- URL: https://arxiv.org/abs/2612.09365
+- Authors: Mai Thi Kim Ngan
 
-### 2. New Putative Global Minima for the Thomson Problem ($s=1$) at $N=722, 743, 745,$ and $777$ with Certified Energy Bounds via GPU Riemannian Optimization and LLM-Assisted Physical Operators
-- Publication date: 2026-12-05
+### 20. SHIBA: Benchmarking In-Database ML Inference over Images and Relational Data
+- Publication date: 2026-12-06
 - Venue: arXiv
 - Tags: LLM-DB
 - Relevance score: 3
-- URL: https://arxiv.org/abs/2612.09066
-- Authors: Hanyu Wang (Independent Computational Research)
+- URL: https://arxiv.org/abs/2612.09408
+- Authors: Douglass Oscarson (Arizona State University); Jaykumar Tandel (Arizona State University); Lulu Xie (Arizona State University); Jia Zou (Arizona State University); Arun Iyengar (Intelligent Data Management and Analytics LLC , US)
 
-### 3. LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces
-- Publication date: 2026-12-05
-- Venue: arXiv
-- Tags: RAG
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.09085
-- Authors: Zixuan Wang (Tsinghua University); Dayu Yue (Looki Tech Limited); Yilin Gui (Looki Tech Limited); Yufeng Zhou (Tsinghua University); Bocong Liu (Looki Tech Limited); Miao Liu (Tsinghua University)
-
-### 4. From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels
-- Publication date: 2026-12-05
-- Venue: arXiv
-- Tags: LLM-DB
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.09022
-- Authors: Hamed Sahebi (University of Stavanger); Dan Sui (University of Stavanger)
-
-### 5. DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym
-- Publication date: 2026-12-05
-- Venue: arXiv
-- Tags: none
-- Relevance score: 2
-- URL: https://arxiv.org/abs/2612.08483
-- Authors: Bhavani Kalisetty (Retriever AI); Arjun Chintapalli (Retriever AI)
-
-### 6. MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels
-- Publication date: 2026-12-04
-- Venue: arXiv
-- Tags: LLM-DB
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.06667
-- Authors: Jiankai Jin (360 AI Security Lab); Xiangzheng Zhang (360 AI Security Lab); Zhao Liu (360 AI Security Lab); Wenzhuo Xu (360 AI Security Lab); Dongdong Yang (Security Lab); Deyue Zhang (360 AI Security Lab); Quanchen Zou (360 AI Security Lab)
-
-### 7. Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery
-- Publication date: 2026-12-04
-- Venue: arXiv
-- Tags: none
-- Relevance score: 2
-- URL: https://arxiv.org/abs/2612.06661
-- Authors: Onur Boyar; Lisa Hamada; Seiji Takeda
-
-### 8. DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for Scenario-level Emotionally Consistent Movie Dubbing
-- Publication date: 2026-12-04
-- Venue: arXiv
-- Tags: RAG
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.06997
-- Authors: Qinglei Wang (Chinese Academy of Sciences, University of Chinese Academy of Sciences); Fan 帆 Yang 杨 (Chinese Academy of Sciences, University of Chinese Academy of Sciences); Yuhang Cheng (Chinese Academy of Sciences, University of Chinese Academy of Sciences); Lin Chen (Beijing Technology and Business University); Leyang Wang (University of Science and Technology of China); Huaye Zhang (Zhejiang University); Jikai Wang (University of Science and Technology of China)
-
-### 9. Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models
-- Publication date: 2026-12-04
-- Venue: arXiv
-- Tags: NL2SQL
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.08419
-- Authors: Kostas Stathis (Royal Holloway University of London)
-
-### 10. Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL
-- Publication date: 2026-12-04
-- Venue: arXiv
-- Tags: LLM-DB
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.06867
-- Authors: Qin Wang (Hunan University); Youhuan Li (Hunan University); Zihui Si (Hunan University); Quanqing Xu (Ant Group (China)); Chuanhui Yang (Ant Group (China)); Peng Peng (Hunan University)
-
-### 11. Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale
-- Publication date: 2026-12-04
-- Venue: arXiv
-- Tags: none
-- Relevance score: 2
-- URL: https://arxiv.org/abs/2612.08227
-- Authors: Hengyue Liang; Bingyu Jiang; Chirag Mandavia; Giuseppe Carenini
-
-### 12. A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform
-- Publication date: 2026-12-04
-- Venue: arXiv
-- Tags: LLM-DB
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.11377
-- Authors: Elias Grünewald; Louis Agha-Mir-Salim; Anna Brabeck; Stefanie Schreiter; Felix Balzer
-
-### 13. When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools
-- Publication date: 2026-12-03
-- Venue: arXiv
-- Tags: text-to-SQL
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.04866
-- Authors: Yuze Gao (Independent Researcher , Singapore); Yu Yuan (Shanghai Maritime University)
-
-### 14. SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement
-- Publication date: 2026-12-03
-- Venue: arXiv
-- Tags: text-to-SQL
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.05176
-- Authors: Jaeyun Park (Kyung Hee University); Yongbin Choi (Kyung Hee University); 최동희 (Pusan National University); Mujeen Sung (Kyung Hee University)
-
-### 15. SemMV: Materialized Views for Semantic Query Processing over Evolving Data
-- Publication date: 2026-12-03
-- Venue: arXiv
-- Tags: query-optimization
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.05260
-- Authors: Wanting Li (National University of Singapore); Hengze Lu (National University of Singapore); Zixin Wei (National University of Singapore); Shanghao Liu (National University of Singapore); Yongjun He (ETH Zurich); Wenqi Jiang (National University of Singapore)
-
-### 16. Resource Utilisation and Optimization for Sustainable Computing
-- Publication date: 2026-12-03
-- Venue: arXiv
-- Tags: query-optimization
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.06143
-- Authors: Mayank Patel (Manipal Academy of Higher Education, Dhirubhai Ambani University); Minal Bhise (Dhirubhai Ambani University)
-
-### 17. PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium
-- Publication date: 2026-12-03
-- Venue: arXiv
-- Tags: knowledge-graph, RAG
-- Relevance score: 4
-- URL: https://arxiv.org/abs/2612.05509
-- Authors: Zhangming Niu (University of Cambridge); Li Fu; Xianglu Xiao; Wenfan Wu; Shenglong Deng; Ruixue Ai; Xiaofeng Wang; Xinyue Zhang; Jieen Deng; Nan Yang; Yingying Fang; Lingkang Kong
-
-### 18. PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications
-- Publication date: 2026-12-03
-- Venue: arXiv
-- Tags: none
-- Relevance score: 2
-- URL: https://arxiv.org/abs/2612.05131
-- Authors: Xiarun Chen (Peking University); Jiaxing Xu (Peking University); Chenhui Cui (Macau University of Science and Technology); Chunrong Fang (Nanjing University); Wenjun Wu (Beihang University); Weiping Wen (Peking University); Tao Li (Beihang University); Rubing Huang (Macau University of Science and Technology); Tsong Yueh Chen (Swinburne University of Technology)
-
-### 19. Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning
-- Publication date: 2026-12-03
-- Venue: arXiv
-- Tags: RAG
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.05414
-- Authors: Qunhui Zhang (Shanghai Jiao Tong University)
-
-### 20. VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration
-- Publication date: 2026-12-02
-- Venue: arXiv
-- Tags: none
-- Relevance score: 2
-- URL: https://arxiv.org/abs/2612.04670
-- Authors: Prasad Manda (Independent Researcher United States); Sharath Chandra Kampili (Independent Researcher United States); Pramod Begur Nagaraj (Independent Researcher United States)
-
-_Omitted 6 additional matched papers from the markdown report to keep it readable._
+_Omitted 23 additional matched papers from the markdown report to keep it readable._

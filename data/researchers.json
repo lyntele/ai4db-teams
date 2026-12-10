@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.1",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   "researchers": [
     {
@@ -31112,6 +31112,11 @@
           "title": "BranchBench: Aligning Database Branching with Agentic Demands",
           "venue": "arXiv (Cornell University)",
           "url": "https://arxiv.org/abs/2604.17180"
+        },
+        {
+          "title": "BranchBenchV2 for Agentic Data Workloads",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.09305"
         }
       ],
       "research_group_url": "",
@@ -31122,7 +31127,7 @@
       "contact_history": [],
       "notes": "Auto-discovered from QS #38 school Columbia University via arXiv (Cornell University) paper \"BranchBench: Aligning Database Branching with Agentic Demands\". Please verify homepage and student availability manually.",
       "added_date": "2026-04-25",
-      "last_updated": "2026-04-25"
+      "last_updated": "2026-12-10"
     },
     {
       "id": "uid-838",
@@ -34873,6 +34878,11 @@
           "title": "OGDA: Ontology-Grounded Data Agents for Reliable Analysis over Heterogeneous Data Lakes",
           "venue": "arXiv (Cornell University)",
           "url": "https://arxiv.org/abs/2611.12114"
+        },
+        {
+          "title": "OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10226"
         }
       ],
       "research_group_url": "",
@@ -34883,7 +34893,7 @@
       "contact_history": [],
       "notes": "Auto-discovered from QS #44 school HKUST via arXiv (Cornell University) paper \"OGDA: Ontology-Grounded Data Agents for Reliable Analysis over Heterogeneous Data Lakes\". Please verify homepage and student availability manually.",
       "added_date": "2026-11-13",
-      "last_updated": "2026-11-13"
+      "last_updated": "2026-12-10"
     },
     {
       "id": "uid-938",
@@ -36287,6 +36297,189 @@
       "notes": "Auto-discovered from QS #17 school Tsinghua University via arXiv paper \"LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces\". Please verify homepage and student availability manually.",
       "added_date": "2026-12-09",
       "last_updated": "2026-12-09"
+    },
+    {
+      "id": "uid-975",
+      "name": "Xinjun Yang",
+      "type": "faculty",
+      "institution": "HKUST",
+      "institution_display_name": "HKUST",
+      "institution_qs_rank": 44,
+      "department": "",
+      "country": "Hong Kong",
+      "region": "Asia",
+      "position": "",
+      "research_focus": [
+        "LLM-DB"
+      ],
+      "tags": [
+        "LLM-DB"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10717"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #44 school HKUST via arXiv paper \"Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-10",
+      "last_updated": "2026-12-10"
+    },
+    {
+      "id": "uid-976",
+      "name": "Eugene Wu",
+      "type": "faculty",
+      "institution": "QS_ColumbiaUniversity_13",
+      "institution_display_name": "Columbia University",
+      "institution_qs_rank": 38,
+      "department": "",
+      "country": "United States",
+      "region": "North America",
+      "position": "",
+      "research_focus": [
+        "LLM-DB"
+      ],
+      "tags": [
+        "LLM-DB"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "BranchBenchV2 for Agentic Data Workloads",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.09305"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #38 school Columbia University via arXiv paper \"BranchBenchV2 for Agentic Data Workloads\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-10",
+      "last_updated": "2026-12-10"
+    },
+    {
+      "id": "uid-977",
+      "name": "Bo Li",
+      "type": "faculty",
+      "institution": "UIUC",
+      "institution_display_name": "UIUC",
+      "institution_qs_rank": 70,
+      "department": "",
+      "country": "USA",
+      "region": "North America",
+      "position": "",
+      "research_focus": [
+        "LLM-DB"
+      ],
+      "tags": [
+        "LLM-DB"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.14029"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #70 school UIUC via arXiv paper \"DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-10",
+      "last_updated": "2026-12-10"
+    },
+    {
+      "id": "uid-978",
+      "name": "Franco Pestilli",
+      "type": "faculty",
+      "institution": "QS_UniversityTexasAustin_7",
+      "institution_display_name": "University of Texas at Austin",
+      "institution_qs_rank": 68,
+      "department": "",
+      "country": "United States",
+      "region": "North America",
+      "position": "",
+      "research_focus": [
+        "database systems"
+      ],
+      "tags": [],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.13658"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #68 school University of Texas at Austin via arXiv paper \"A standardized schema for automated meta-analysis of white-matter tracts literature\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-10",
+      "last_updated": "2026-12-10"
+    },
+    {
+      "id": "uid-979",
+      "name": "Shi Wu",
+      "type": "faculty",
+      "institution": "ZJU",
+      "institution_display_name": "Zhejiang University",
+      "institution_qs_rank": 49,
+      "department": "",
+      "country": "China",
+      "region": "Asia",
+      "position": "",
+      "research_focus": [
+        "LLM-DB"
+      ],
+      "tags": [
+        "LLM-DB"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10160"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #49 school Zhejiang University via arXiv paper \"Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-10",
+      "last_updated": "2026-12-10"
     }
   ]
 }
