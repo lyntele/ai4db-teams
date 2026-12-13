@@ -1,32 +1,24 @@
 # DB + LLM Daily Literature Watch
 
-- Run date: 2026-12-12
-- Scan window: 2026-12-05 to 2026-12-12
+- Run date: 2026-12-13
+- Scan window: 2026-12-06 to 2026-12-13
 - Watchlist id: `db_llm`
 - Scope: Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.
 
 ## Summary
 
-- OpenAlex works fetched: 1370
-- Works matching this watchlist: 39
-- New researchers added to site: 5
+- OpenAlex works fetched: 1433
+- Works matching this watchlist: 35
+- New researchers added to site: 0
 - Existing researchers updated: 0
 - Industrial team members added: 0
 - Industrial team members updated: 0
-- Papers that mapped to site entries: 13
-- Skipped by relevance score: 1024
-- Skipped by venue: 37
-- Skipped by DB+LLM focus filter: 270
-- Skipped by institution matching: 26
-- Skipped by author-role guardrail: 48
-
-## Newly Added Researchers
-
-- Gao Cong (Nanyang Technological University, Singapore (NTU Singapore))
-- Hubert Mohr-Daurat (Imperial College London)
-- Holger Pirk (Imperial College London)
-- Onur Mutlu (ETH Zurich)
-- Jason Cong (University of California, Los Angeles (UCLA))
+- Papers that mapped to site entries: 12
+- Skipped by relevance score: 1119
+- Skipped by venue: 34
+- Skipped by DB+LLM focus filter: 245
+- Skipped by institution matching: 23
+- Skipped by author-role guardrail: 47
 
 ## Matched Papers
 
@@ -60,7 +52,7 @@
 - Tags: knowledge-graph, LLM-DB
 - Relevance score: 4
 - URL: https://arxiv.org/abs/2612.16945
-- Authors: Sihem Amer Yahia (Centre National de la Recherche Scientifique, Université Grenoble Alpes); Beatriz Flamia Azevedo (Universidade Politécnica de Bragança); Beatrice Amico (University of Verona); Bianca Benelli (University of Verona); Antonis Bezes (National Observatory of Athens); Sarab Boussouar (Centre National de la Recherche Scientifique, Université Grenoble Alpes); Zoé Chevallier (University of Verona); Carlo Combi (University of Verona); Jonathan Fürst (ZHAW Zurich University of Applied Sciences); Thora Hagen (Leibniz Institute for the German Language); Paweł Kamocki (Leibniz Institute for the German Language); George Katsogiannis-Meimarakis (Athena Research and Innovation Center In Information Communication & Knowledge Technologies, Université Grenoble Alpes)
+- Authors: Sihem Amer Yahia (Centre National de la Recherche Scientifique, Université Grenoble Alpes); Beatriz Flamia Azevedo (Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics); Beatrice Amico (University of Verona); Bianca Benelli (University of Verona); Antonis Bezes (National Observatory of Athens); Sarab Boussouar (Centre National de la Recherche Scientifique, Université Grenoble Alpes); Zoé Chevallier (University of Verona); Carlo Combi (University of Verona); Jonathan Fürst (ZHAW Zurich University of Applied Sciences); Thora Hagen (Leibniz Institute for the German Language); Paweł Kamocki (Leibniz Institute for the German Language); George Katsogiannis-Meimarakis (Athena Research and Innovation Center In Information Communication & Knowledge Technologies, Université Grenoble Alpes)
 
 ### 5. BOSS - An architecture for database kernel composition
 - Publication date: 2026-12-10
@@ -190,4 +182,4 @@
 - URL: https://arxiv.org/abs/2612.14029
 - Authors: Yang Zhang (University of Illinois Urbana-Champaign); Chengquan Guo (University of Chicago); Qichang Liu (University of Illinois Urbana-Champaign); Bo Li (University of Illinois Urbana-Champaign)
 
-_Omitted 19 additional matched papers from the markdown report to keep it readable._
+_Omitted 15 additional matched papers from the markdown report to keep it readable._

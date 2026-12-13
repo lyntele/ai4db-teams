@@ -16,63 +16,26 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-12",
+  "run_date": "2026-12-13",
   "scan_window": {
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-12"
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13"
   },
   "summary": {
-    "openalex_works_fetched": 1370,
-    "watchlist_matches": 39,
-    "new_researchers_added": 5,
+    "openalex_works_fetched": 1433,
+    "watchlist_matches": 35,
+    "new_researchers_added": 0,
     "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
-    "papers_mapped_to_site_entries": 13,
-    "skipped_due_to_score": 1024,
-    "skipped_due_to_venue": 37,
-    "skipped_due_to_focus": 270,
-    "skipped_due_to_institution": 26,
-    "skipped_due_to_role": 48
+    "papers_mapped_to_site_entries": 12,
+    "skipped_due_to_score": 1119,
+    "skipped_due_to_venue": 34,
+    "skipped_due_to_focus": 245,
+    "skipped_due_to_institution": 23,
+    "skipped_due_to_role": 47
   },
-  "new_researchers": [
-    {
-      "name": "Gao Cong",
-      "institution": "Nanyang Technological University, Singapore (NTU Singapore)",
-      "tags": [
-        "data-agents"
-      ]
-    },
-    {
-      "name": "Hubert Mohr-Daurat",
-      "institution": "Imperial College London",
-      "tags": [
-        "LLM-DB"
-      ]
-    },
-    {
-      "name": "Holger Pirk",
-      "institution": "Imperial College London",
-      "tags": [
-        "LLM-DB"
-      ]
-    },
-    {
-      "name": "Onur Mutlu",
-      "institution": "ETH Zurich",
-      "tags": [
-        "query-optimization",
-        "LLM-DB"
-      ]
-    },
-    {
-      "name": "Jason Cong",
-      "institution": "University of California, Los Angeles (UCLA)",
-      "tags": [
-        "RAG"
-      ]
-    }
-  ],
+  "new_researchers": [],
   "papers": [
     {
       "title": "Scale or Scrutiny? Evaluating a Conversational Fact-Checking Assistant with LLM Simulators and Professional Fact-Checkers",
@@ -277,7 +240,7 @@
         {
           "name": "Gao Cong",
           "affiliation": "Nanyang Technological University",
-          "is_corresponding": false
+          "is_corresponding": true
         }
       ]
     },
@@ -299,7 +262,7 @@
         },
         {
           "name": "Beatriz Flamia Azevedo",
-          "affiliation": "Universidade Politécnica de Bragança",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
           "is_corresponding": false
         },
         {
@@ -369,7 +332,7 @@
         },
         {
           "name": "Gabriel Leite",
-          "affiliation": "Universidade Politécnica de Bragança",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
           "is_corresponding": false
         },
         {
@@ -399,7 +362,7 @@
         },
         {
           "name": "Themis Palpanas",
-          "affiliation": "Sorbonne Paris Cité",
+          "affiliation": "Université Paris Cité",
           "is_corresponding": false
         },
         {
@@ -414,7 +377,7 @@
         },
         {
           "name": "Ana I. Pereira",
-          "affiliation": "Universidade Politécnica de Bragança",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
           "is_corresponding": false
         },
         {
@@ -424,7 +387,7 @@
         },
         {
           "name": "Yanlin Qi",
-          "affiliation": "Sorbonne Paris Cité",
+          "affiliation": "Université Paris Cité",
           "is_corresponding": false
         },
         {
@@ -439,12 +402,12 @@
         },
         {
           "name": "Sophia Sideri",
-          "affiliation": "Sorbonne Paris Cité, Supercomputación Castilla y León",
+          "affiliation": "Université Paris Cité, Supercomputación Castilla y León",
           "is_corresponding": false
         },
         {
           "name": "Tânia Silva",
-          "affiliation": "Universidade Politécnica de Bragança",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
           "is_corresponding": false
         },
         {
@@ -552,7 +515,7 @@
         {
           "name": "Bo Yang",
           "affiliation": "",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Konosuke Temmei",
@@ -687,7 +650,7 @@
         {
           "name": "Jie Wang",
           "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Honghua Huang",
@@ -712,7 +675,7 @@
         {
           "name": "Shiguo Lian",
           "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": false
+          "is_corresponding": true
         }
       ]
     },
@@ -786,7 +749,7 @@
         {
           "name": "Vignesh Kumar Kembu",
           "affiliation": "University of Pavia",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Antonino Nocera",
@@ -850,7 +813,7 @@
         {
           "name": "Leiming Yan",
           "affiliation": "Nanjing University of Information Science and Technology",
-          "is_corresponding": false
+          "is_corresponding": true
         }
       ]
     },
@@ -897,7 +860,7 @@
         {
           "name": "Saptarshi Bej",
           "affiliation": "Indian Institute of Science Education and Research Thiruvananthapuram",
-          "is_corresponding": false
+          "is_corresponding": true
         }
       ]
     },
@@ -914,7 +877,7 @@
         {
           "name": "许楚宏",
           "affiliation": "Sofia University \"St. Kliment Ohridski\"",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Bo Su",
@@ -988,7 +951,7 @@
         {
           "name": "Bo Li",
           "affiliation": "University of Illinois Urbana-Champaign",
-          "is_corresponding": false
+          "is_corresponding": true
         }
       ]
     },
@@ -1121,7 +1084,7 @@
         {
           "name": "Zhipeng Gao",
           "affiliation": "Zhejiang University",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Yutian Tang",
@@ -1529,12 +1492,12 @@
         {
           "name": "Bin Liu",
           "affiliation": "ByteDance (China)",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Yilei Wang",
           "affiliation": "ByteDance (China)",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Yifeng Lu",
@@ -1833,107 +1796,6 @@
         {
           "name": "Eugene Wu",
           "affiliation": "Columbia University",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "New Putative Global Minima for the Thomson Problem ($s=1$) at $N=722, 743, 745,$ and $777$ with Certified Energy Bounds via GPU Riemannian Optimization and LLM-Assisted Physical Operators",
-      "publication_date": "2026-12-05",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.09066",
-      "authors": [
-        {
-          "name": "Hanyu Wang",
-          "affiliation": "Independent Computational Research",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
-      "publication_date": "2026-12-05",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.09085",
-      "authors": [
-        {
-          "name": "Zixuan Wang",
-          "affiliation": "Tsinghua University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Dayu Yue",
-          "affiliation": "Tsinghua University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yilin Gui",
-          "affiliation": "Tsinghua University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yufeng Zhou",
-          "affiliation": "Looki Tech Limited",
-          "is_corresponding": false
-        },
-        {
-          "name": "Bocong Liu",
-          "affiliation": "Tsinghua University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Miao Liu",
-          "affiliation": "Looki Tech Limited",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels",
-      "publication_date": "2026-12-05",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.09022",
-      "authors": [
-        {
-          "name": "Hamed Sahebi",
-          "affiliation": "University of Stavanger",
-          "is_corresponding": true
-        },
-        {
-          "name": "Dan Sui",
-          "affiliation": "University of Stavanger",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
-      "publication_date": "2026-12-05",
-      "venue": "arXiv",
-      "tags": [],
-      "relevance_score": 2,
-      "url": "https://arxiv.org/abs/2612.08483",
-      "authors": [
-        {
-          "name": "Bhavani Kalisetty",
-          "affiliation": "Retriever AI",
-          "is_corresponding": false
-        },
-        {
-          "name": "Arjun Chintapalli",
-          "affiliation": "Retriever AI",
           "is_corresponding": false
         }
       ]
