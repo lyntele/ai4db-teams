@@ -16,27 +16,74 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-13",
+  "run_date": "2026-12-14",
   "scan_window": {
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-13"
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14"
   },
   "summary": {
-    "openalex_works_fetched": 1433,
-    "watchlist_matches": 35,
+    "openalex_works_fetched": 1431,
+    "watchlist_matches": 31,
     "new_researchers_added": 0,
     "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
-    "papers_mapped_to_site_entries": 12,
+    "papers_mapped_to_site_entries": 10,
     "skipped_due_to_score": 1119,
-    "skipped_due_to_venue": 34,
-    "skipped_due_to_focus": 245,
-    "skipped_due_to_institution": 23,
-    "skipped_due_to_role": 47
+    "skipped_due_to_venue": 35,
+    "skipped_due_to_focus": 246,
+    "skipped_due_to_institution": 21,
+    "skipped_due_to_role": 36
   },
   "new_researchers": [],
   "papers": [
+    {
+      "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+      "publication_date": "2026-12-11",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.18054",
+      "authors": [
+        {
+          "name": "Xiangcheng Zhan",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zile Chen",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "MalAgent: Explainable Fileless Malware Detection Without Labeled Training Data",
+      "publication_date": "2026-12-11",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.18032",
+      "authors": [
+        {
+          "name": "Nguyen Khanh Son",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Barbara Carminati",
+          "affiliation": "University of Insubria",
+          "is_corresponding": false
+        },
+        {
+          "name": "Elena Ferrari",
+          "affiliation": "University of Insubria",
+          "is_corresponding": false
+        }
+      ]
+    },
     {
       "title": "Scale or Scrutiny? Evaluating a Conversational Fact-Checking Assistant with LLM Simulators and Professional Fact-Checkers",
       "publication_date": "2026-12-10",
@@ -468,7 +515,7 @@
         {
           "name": "P. S. Eldridge",
           "affiliation": "",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Mateusz Faltyn",
@@ -637,49 +684,6 @@
       ]
     },
     {
-      "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
-      "publication_date": "2026-12-09",
-      "venue": "arXiv",
-      "tags": [
-        "knowledge-graph",
-        "RAG"
-      ],
-      "relevance_score": 4,
-      "url": "https://arxiv.org/abs/2612.14382",
-      "authors": [
-        {
-          "name": "Jie Wang",
-          "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": true
-        },
-        {
-          "name": "Honghua Huang",
-          "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Xi Ge",
-          "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jianhui Su",
-          "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Wen Liu",
-          "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Shiguo Lian",
-          "affiliation": "China United Network Communications Group (China)",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
       "title": "FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications",
       "publication_date": "2026-12-09",
       "venue": "arXiv",
@@ -764,6 +768,48 @@
         {
           "name": "Vinod P.",
           "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "DAG-KBQA: Generating and Retrieving Logical Forms for Knowledge Base Question Answering via Directed Acyclic Graph Topology",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "NL2SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.17493",
+      "authors": [
+        {
+          "name": "Xiaopeng Li",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "KunPeng Du",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jishu Wang",
+          "affiliation": "Yunnan Normal University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuhang Zheng",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shaoheng Xie",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xuan Zhang",
+          "affiliation": "Yunnan University, Yunnan Key Laboratory of Software Engineering",
           "is_corresponding": false
         }
       ]
@@ -973,38 +1019,6 @@
       ]
     },
     {
-      "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
-      "publication_date": "2026-12-08",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.13965",
-      "authors": [
-        {
-          "name": "Sanjali Yadav",
-          "affiliation": "University of Maryland, College Park",
-          "is_corresponding": false
-        },
-        {
-          "name": "Udit Gupta",
-          "affiliation": "Cornell University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Tom Goldstein",
-          "affiliation": "University of Maryland, College Park",
-          "is_corresponding": false
-        },
-        {
-          "name": "Bahar Asgari",
-          "affiliation": "University of Maryland, College Park",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
       "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
       "publication_date": "2026-12-08",
       "venue": "arXiv",
@@ -1121,7 +1135,7 @@
         {
           "name": "Yisen Gao",
           "affiliation": "Hong Kong University of Science and Technology",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Boyi Zhang",
@@ -1549,7 +1563,7 @@
         {
           "name": "Bin Wu",
           "affiliation": "Hong Kong University of Science and Technology",
-          "is_corresponding": false
+          "is_corresponding": true
         },
         {
           "name": "Yin Li",
@@ -1589,213 +1603,6 @@
         {
           "name": "Xinjun Yang",
           "affiliation": "Hong Kong University of Science and Technology",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies",
-      "publication_date": "2026-12-06",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.09365",
-      "authors": [
-        {
-          "name": "Mai Thi Kim Ngan",
-          "affiliation": "",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "SHIBA: Benchmarking In-Database ML Inference over Images and Relational Data",
-      "publication_date": "2026-12-06",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.09408",
-      "authors": [
-        {
-          "name": "Douglass Oscarson",
-          "affiliation": "Arizona State University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jaykumar Tandel",
-          "affiliation": "Arizona State University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Lulu Xie",
-          "affiliation": "Arizona State University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jia Zou",
-          "affiliation": "Arizona State University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Arun Iyengar",
-          "affiliation": "Intelligent Data Management and Analytics LLC , US",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Post-Quantum Encrypted Databases: The Case for Horizon-Partitioned Secure Data Management",
-      "publication_date": "2026-12-06",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.09285",
-      "authors": [
-        {
-          "name": "Shufan Zhang",
-          "affiliation": "University of Waterloo",
-          "is_corresponding": false
-        },
-        {
-          "name": "Vishal Chakraborty",
-          "affiliation": "Hasso Plattner Institute",
-          "is_corresponding": false
-        },
-        {
-          "name": "Xi He",
-          "affiliation": "University of Waterloo",
-          "is_corresponding": false
-        },
-        {
-          "name": "Ashish Kundu",
-          "affiliation": "Cisco Systems (United States)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Ramana Rao Kompella",
-          "affiliation": "Cisco Systems (United States)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sharad Mehrotra",
-          "affiliation": "University of California, Irvine",
-          "is_corresponding": false
-        },
-        {
-          "name": "Nalini Venkatasubramanian",
-          "affiliation": "University of California, Irvine",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery",
-      "publication_date": "2026-12-06",
-      "venue": "arXiv",
-      "tags": [
-        "RAG",
-        "vector-DB",
-        "LLM-DB"
-      ],
-      "relevance_score": 5,
-      "url": "https://arxiv.org/abs/2612.09422",
-      "authors": [
-        {
-          "name": "Tayyab Ali",
-          "affiliation": "Towson University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sowmya Sathi",
-          "affiliation": "Towson University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Shivani Samarla",
-          "affiliation": "Towson University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hong Li",
-          "affiliation": "Towson University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Xiaocan Lucy Wang",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Bill Helman",
-          "affiliation": "Towson University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Rick Davis",
-          "affiliation": "Towson University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Xin Huang",
-          "affiliation": "Towson University",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "BranchBenchV2 for Agentic Data Workloads",
-      "publication_date": "2026-12-06",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.09305",
-      "authors": [
-        {
-          "name": "Elaine Ang",
-          "affiliation": "Columbia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sam Weldon",
-          "affiliation": "Columbia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "In Keun Kim",
-          "affiliation": "Columbia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Dhiaa Mejdi",
-          "affiliation": "Independent Researcher",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hamdaan Fysudeen",
-          "affiliation": "Columbia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Haonan Wang",
-          "affiliation": "Columbia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Kostis Kaffes",
-          "affiliation": "Columbia University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Eugene Wu",
-          "affiliation": "Columbia University",
           "is_corresponding": false
         }
       ]
