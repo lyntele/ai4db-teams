@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.1",
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-15"
   },
   "researchers": [
     {
@@ -2303,7 +2303,7 @@
       "contact_history": [],
       "notes": "Microsoft Research Redmond NL2SQL 方向。",
       "added_date": "2026-03-24",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-15",
       "members": [
         {
           "name": "Qian Liu",
@@ -2508,6 +2508,18 @@
           "position": "Researcher",
           "homepage": "",
           "notes": "由 1 篇相关论文作者回填，示例论文：\"HarnessSQL: Harness-Native Training for SQL Agents in Realistic Database Environments\" (arXiv)。"
+        },
+        {
+          "name": "Jonathan Mace",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"Kustodian: Discovering Cloud Telemetry Semantics for Agentic Querying\" (arXiv)。"
+        },
+        {
+          "name": "Philip A. Bernstein",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"Kustodian: Discovering Cloud Telemetry Semantics for Agentic Querying\" (arXiv)。"
         }
       ]
     },
@@ -36667,6 +36679,43 @@
       "notes": "Auto-discovered from QS #46 school University of California, Los Angeles (UCLA) via arXiv paper \"HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference\". Please verify homepage and student availability manually.",
       "added_date": "2026-12-12",
       "last_updated": "2026-12-12"
+    },
+    {
+      "id": "uid-985",
+      "name": "Yulia Tsvetkov",
+      "type": "faculty",
+      "institution": "QS_UniversityWashington_10",
+      "institution_display_name": "University of Washington",
+      "institution_qs_rank": 81,
+      "department": "",
+      "country": "United States",
+      "region": "North America",
+      "position": "",
+      "research_focus": [
+        "RAG"
+      ],
+      "tags": [
+        "RAG"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18709"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #81 school University of Washington via arXiv paper \"R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-15",
+      "last_updated": "2026-12-15"
     }
   ]
 }

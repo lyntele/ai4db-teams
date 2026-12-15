@@ -1,0 +1,1327 @@
+{
+  "watchlist_id": "db_llm",
+  "watchlist_name": "DB + LLM",
+  "description": "Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.",
+  "search_terms": [
+    "text-to-sql",
+    "nl2sql",
+    "natural language to sql",
+    "sql generation language model",
+    "llm sql",
+    "sql agent",
+    "database llm",
+    "llm database",
+    "database agent",
+    "data agent sql",
+    "schema linking sql",
+    "rag sql"
+  ],
+  "run_date": "2026-12-15",
+  "scan_window": {
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15"
+  },
+  "summary": {
+    "openalex_works_fetched": 1415,
+    "watchlist_matches": 31,
+    "new_researchers_added": 1,
+    "existing_researchers_updated": 0,
+    "industrial_members_added": 2,
+    "industrial_members_updated": 0,
+    "papers_mapped_to_site_entries": 8,
+    "skipped_due_to_score": 1117,
+    "skipped_due_to_venue": 36,
+    "skipped_due_to_focus": 231,
+    "skipped_due_to_institution": 23,
+    "skipped_due_to_role": 45
+  },
+  "new_researchers": [
+    {
+      "name": "Yulia Tsvetkov",
+      "institution": "University of Washington",
+      "tags": [
+        "RAG"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "title": "Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval",
+      "publication_date": "2026-12-12",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.19826",
+      "authors": [
+        {
+          "name": "Eyal Stolov",
+          "affiliation": "Bar-Ilan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yoav Goldberg",
+          "affiliation": "Bar-Ilan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Oren Glickman",
+          "affiliation": "Bar-Ilan University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Kustodian: Discovering Cloud Telemetry Semantics for Agentic Querying",
+      "publication_date": "2026-12-12",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.20169",
+      "authors": [
+        {
+          "name": "Lucas Castanheira",
+          "affiliation": "Carnegie Mellon University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Philip A. Bernstein",
+          "affiliation": "Microsoft (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jonathan Mace",
+          "affiliation": "Microsoft (United States)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes",
+      "publication_date": "2026-12-12",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.20006",
+      "authors": [
+        {
+          "name": "Wenlong Zhang",
+          "affiliation": "Stevens Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Denghui Zhang",
+          "affiliation": "Stevens Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lixian Chen",
+          "affiliation": "University of Delaware",
+          "is_corresponding": false
+        },
+        {
+          "name": "Efe Ozkaya",
+          "affiliation": "Icahn School of Medicine at Mount Sinai",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tian Shi",
+          "affiliation": "Exciton Technologies (Canada)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ping Wang",
+          "affiliation": "Stevens Institute of Technology",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+      "publication_date": "2026-12-11",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.18054",
+      "authors": [
+        {
+          "name": "Xiangcheng Zhan",
+          "affiliation": "",
+          "is_corresponding": true
+        },
+        {
+          "name": "Zile Chen",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+      "publication_date": "2026-12-11",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.18709",
+      "authors": [
+        {
+          "name": "Michael Theologitis",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Brooke Fisher",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Haemin Choi",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hoda Ayad",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dean Light",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Benjamin Newman",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shuyue Stella Li",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tanu Mitra",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dan Mircea Suciu",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yulia Tsvetkov",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "MalAgent: Explainable Fileless Malware Detection Without Labeled Training Data",
+      "publication_date": "2026-12-11",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.18032",
+      "authors": [
+        {
+          "name": "Nguyen Khanh Son",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Barbara Carminati",
+          "affiliation": "University of Insubria",
+          "is_corresponding": false
+        },
+        {
+          "name": "Elena Ferrari",
+          "affiliation": "University of Insubria",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+      "publication_date": "2026-12-11",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.18963",
+      "authors": [
+        {
+          "name": "Sanjay Raghavendra",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zefang Liu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kushal Chawla",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sangwoo Cho",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shi-Xiong Zhang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sambit Sahu",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Scale or Scrutiny? Evaluating a Conversational Fact-Checking Assistant with LLM Simulators and Professional Fact-Checkers",
+      "publication_date": "2026-12-10",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.16303",
+      "authors": [
+        {
+          "name": "Ivan Vykopal",
+          "affiliation": "Kempelen Institute of Intelligent Technologies, Brno University of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Michal Gregor",
+          "affiliation": "Kempelen Institute of Intelligent Technologies",
+          "is_corresponding": false
+        },
+        {
+          "name": "Marián Šimko",
+          "affiliation": "Kempelen Institute of Intelligent Technologies",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases",
+      "publication_date": "2026-12-10",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.16627",
+      "authors": [
+        {
+          "name": "Mayank Kabra",
+          "affiliation": "ETH Zurich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Harshita Gupta",
+          "affiliation": "ETH Zurich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Phillip Widdowson",
+          "affiliation": "ETH Zurich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Eirini Tzermpou",
+          "affiliation": "ETH Zurich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rakesh Nadig",
+          "affiliation": "ETH Zurich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ataberk Olgun",
+          "affiliation": "ETH Zurich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rakesh Kumar",
+          "affiliation": "National Taiwan Normal University, Norwegian University of Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Onur Mutlu",
+          "affiliation": "ETH Zurich, New York University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+      "publication_date": "2026-12-10",
+      "venue": "arXiv",
+      "tags": [
+        "data-agents"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.16865",
+      "authors": [
+        {
+          "name": "Z Wang",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mengying Xu",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zheng Wang",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yunyang Liu",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zuhao Yang",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yanyu Chen",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rui Lin",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinghan Ren",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yichu Chen",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chengyi Zhang",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhongyi Liu",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zili Wang",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Keming Wu",
+          "affiliation": "Labs DataGallery Team , Independent Researcher",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chuanjie Gong",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaoying Tan",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Luning Wang",
+          "affiliation": "Labs DataGallery Team , Independent Researcher",
+          "is_corresponding": false
+        },
+        {
+          "name": "Cong Wang",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ran Bai",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhenghai Zhang",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wei Liu",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yang Ren",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xun Xue",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gao Cong",
+          "affiliation": "Nanyang Technological University",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "DataGEMS - Next Generation Intelligent Dataset Search",
+      "publication_date": "2026-12-10",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.16945",
+      "authors": [
+        {
+          "name": "Sihem Amer Yahia",
+          "affiliation": "Centre National de la Recherche Scientifique, Université Grenoble Alpes",
+          "is_corresponding": false
+        },
+        {
+          "name": "Beatriz Flamia Azevedo",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
+          "is_corresponding": false
+        },
+        {
+          "name": "Beatrice Amico",
+          "affiliation": "University of Verona",
+          "is_corresponding": false
+        },
+        {
+          "name": "Bianca Benelli",
+          "affiliation": "University of Verona",
+          "is_corresponding": false
+        },
+        {
+          "name": "Antonis Bezes",
+          "affiliation": "National Observatory of Athens",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sarab Boussouar",
+          "affiliation": "Centre National de la Recherche Scientifique, Université Grenoble Alpes",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zoé Chevallier",
+          "affiliation": "University of Verona",
+          "is_corresponding": false
+        },
+        {
+          "name": "Carlo Combi",
+          "affiliation": "University of Verona",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jonathan Fürst",
+          "affiliation": "ZHAW Zurich University of Applied Sciences",
+          "is_corresponding": false
+        },
+        {
+          "name": "Thora Hagen",
+          "affiliation": "Leibniz Institute for the German Language",
+          "is_corresponding": false
+        },
+        {
+          "name": "Paweł Kamocki",
+          "affiliation": "Leibniz Institute for the German Language",
+          "is_corresponding": false
+        },
+        {
+          "name": "George Katsogiannis-Meimarakis",
+          "affiliation": "Athena Research and Innovation Center In Information Communication & Knowledge Technologies, Université Grenoble Alpes",
+          "is_corresponding": false
+        },
+        {
+          "name": "Vassiliki Kotroni",
+          "affiliation": "National Observatory of Athens",
+          "is_corresponding": false
+        },
+        {
+          "name": "Georgia Koutrika",
+          "affiliation": "Athena Research and Innovation Center In Information Communication & Knowledge Technologies",
+          "is_corresponding": false
+        },
+        {
+          "name": "Eleni Petra",
+          "affiliation": "Athena Research and Innovation Center In Information Communication & Knowledge Technologies",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gabriel Leite",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
+          "is_corresponding": false
+        },
+        {
+          "name": "Matteo Lissandrini",
+          "affiliation": "University of Verona",
+          "is_corresponding": false
+        },
+        {
+          "name": "Silviu Maniu",
+          "affiliation": "Centre National de la Recherche Scientifique, Université Grenoble Alpes",
+          "is_corresponding": false
+        },
+        {
+          "name": "Niccolò Marastoni",
+          "affiliation": "University of Verona",
+          "is_corresponding": false
+        },
+        {
+          "name": "Krzysztof Natalicz",
+          "affiliation": "Idego , Poland",
+          "is_corresponding": false
+        },
+        {
+          "name": "Farhad Nooralahzadeh",
+          "affiliation": "ZHAW Zurich University of Applied Sciences",
+          "is_corresponding": false
+        },
+        {
+          "name": "Themis Palpanas",
+          "affiliation": "Université Paris Cité",
+          "is_corresponding": false
+        },
+        {
+          "name": "Giorgos Papanikos",
+          "affiliation": "CITE , Greece",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lucas Peirone",
+          "affiliation": "Centre National de la Recherche Scientifique, Université Grenoble Alpes",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ana I. Pereira",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
+          "is_corresponding": false
+        },
+        {
+          "name": "Elisa Quintarelli",
+          "affiliation": "University of Verona",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yanlin Qi",
+          "affiliation": "Université Paris Cité",
+          "is_corresponding": false
+        },
+        {
+          "name": "Fabio Scherrer",
+          "affiliation": "ZHAW Zurich University of Applied Sciences",
+          "is_corresponding": false
+        },
+        {
+          "name": "Friedemann Schwenkreis",
+          "affiliation": "Baden-Wuerttemberg Cooperative State University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sophia Sideri",
+          "affiliation": "Université Paris Cité, Supercomputación Castilla y León",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tânia Silva",
+          "affiliation": "Universidade Politécnica de Bragança, Research Centre in Digitalization and Intelligent Robotics",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mike Xydas",
+          "affiliation": "Athena Research and Innovation Center In Information Communication & Knowledge Technologies",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kurt Stockinger",
+          "affiliation": "ZHAW Zurich University of Applied Sciences",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "BOSS - An architecture for database kernel composition",
+      "publication_date": "2026-12-10",
+      "venue": "The VLDB Journal",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 2,
+      "url": "https://doi.org/10.1007/s00778-026-01018-x",
+      "authors": [
+        {
+          "name": "Hubert Mohr-Daurat",
+          "affiliation": "Imperial College London",
+          "is_corresponding": true
+        },
+        {
+          "name": "Malhar Rajpal",
+          "affiliation": "Imperial College London",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xuan Sun",
+          "affiliation": "University of Edinburgh",
+          "is_corresponding": false
+        },
+        {
+          "name": "Holger Pirk",
+          "affiliation": "Imperial College London",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "data-agents",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.15333",
+      "authors": [
+        {
+          "name": "P. S. Eldridge",
+          "affiliation": "",
+          "is_corresponding": true
+        },
+        {
+          "name": "Mateusz Faltyn",
+          "affiliation": "Trilemma Foundation",
+          "is_corresponding": false
+        },
+        {
+          "name": "Minh Nguyen",
+          "affiliation": "Florida Atlantic University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.14499",
+      "authors": [
+        {
+          "name": "Dongyu Liu",
+          "affiliation": "University of California, Davis",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yueqiao Chen",
+          "affiliation": "University of California, Davis",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.14857",
+      "authors": [
+        {
+          "name": "Bo Yang",
+          "affiliation": "",
+          "is_corresponding": true
+        },
+        {
+          "name": "Konosuke Temmei",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shinji Takamune",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rui Sugeta",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "美穂 橋本",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Akinori Kuriyama",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kengou Higashi",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Toshiharu Sassa",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hideyuki Tanaka",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sumihiro Shirai",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hidehisa Soejima",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kōichi Nakao",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shuhei Noyori",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Junko Watanabe",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mieko Shimizu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Keiichirou Okamoto",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Masahiro Kubo",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.15731",
+      "authors": [
+        {
+          "name": "Zifan He",
+          "affiliation": "University of California, Los Angeles",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rui Ma",
+          "affiliation": "Microsoft (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yang Wang",
+          "affiliation": "Microsoft (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "David Sun",
+          "affiliation": "University of California, Los Angeles",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jason Cong",
+          "affiliation": "University of California, Los Angeles",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.14382",
+      "authors": [
+        {
+          "name": "Jie Wang",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": true
+        },
+        {
+          "name": "Honghua Huang",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xi Ge",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jianhui Su",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wen Liu",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shiguo Lian",
+          "affiliation": "China United Network Communications Group (China)",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.14567",
+      "authors": [
+        {
+          "name": "Jyotishka Das",
+          "affiliation": "MICS, LISN, CDS",
+          "is_corresponding": false
+        },
+        {
+          "name": "Francesca Bugiotti",
+          "affiliation": "Laboratoire Interdisciplinaire des Sciences du Numérique",
+          "is_corresponding": false
+        },
+        {
+          "name": "Paul-Henry Courn{è}de",
+          "affiliation": "MICS",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.14463",
+      "authors": [
+        {
+          "name": "Avinash Kumar Singh",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shikhar Dave. Bhaskarjit Sarmah",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Stefano Pasquali",
+          "affiliation": "Domyn New York , NY , USA",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.15364",
+      "authors": [
+        {
+          "name": "Renugadevi N",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Vignesh Kumar Kembu",
+          "affiliation": "University of Pavia",
+          "is_corresponding": true
+        },
+        {
+          "name": "Antonino Nocera",
+          "affiliation": "University of Pavia",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mitul Bhavesh Sheth",
+          "affiliation": "Cochin University of Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Vinod P.",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "DAG-KBQA: Generating and Retrieving Logical Forms for Knowledge Base Question Answering via Directed Acyclic Graph Topology",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "NL2SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.17493",
+      "authors": [
+        {
+          "name": "Xiaopeng Li",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "KunPeng Du",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jishu Wang",
+          "affiliation": "Yunnan Normal University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuhang Zheng",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shaoheng Xie",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xuan Zhang",
+          "affiliation": "Yunnan University, Yunnan Key Laboratory of Software Engineering",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.14537",
+      "authors": [
+        {
+          "name": "Manuela Bergau",
+          "affiliation": "",
+          "is_corresponding": true
+        },
+        {
+          "name": "Moritz Lange",
+          "affiliation": "Fraunhofer Institute for Intelligent Analysis and Information Systems, Lamarr Institute for Machine Learning and Artificial Intelligence",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rafet Sifa",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.14246",
+      "authors": [
+        {
+          "name": "Xinlong Xu",
+          "affiliation": "Nanjing University of Information Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Leiming Yan",
+          "affiliation": "Nanjing University of Information Science and Technology",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "A large language model mined database of defect levels in semiconductors",
+      "publication_date": "2026-12-09",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.14243",
+      "authors": [
+        {
+          "name": "Md Habibur Rahman",
+          "affiliation": "Purdue University West Lafayette",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yi Yang",
+          "affiliation": "Purdue University West Lafayette",
+          "is_corresponding": false
+        },
+        {
+          "name": "Arun Mannodi-Kanakkithodi",
+          "affiliation": "Purdue University West Lafayette",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "NeuroLens: An Evidence-Grounded, Self-Updating Retrieval-Augmented Generation Workbench for Parkinson's Disease Literature",
+      "publication_date": "2026-12-08",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.12791",
+      "authors": [
+        {
+          "name": "Harshit Kumar",
+          "affiliation": "Indian Institute of Science Education and Research Thiruvananthapuram",
+          "is_corresponding": false
+        },
+        {
+          "name": "Saptarshi Bej",
+          "affiliation": "Indian Institute of Science Education and Research Thiruvananthapuram",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "publication_date": "2026-12-08",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.12564",
+      "authors": [
+        {
+          "name": "许楚宏",
+          "affiliation": "Sofia University \"St. Kliment Ohridski\"",
+          "is_corresponding": true
+        },
+        {
+          "name": "Bo Su",
+          "affiliation": "Indiana University",
+          "is_corresponding": false
+        },
+        {
+          "name": "ZIyao Chen",
+          "affiliation": "University of California San Diego",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ruiyang Xu",
+          "affiliation": "Northeastern University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shimeng Dai",
+          "affiliation": "Michigan State University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinyu Qiu",
+          "affiliation": "Northeastern University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "publication_date": "2026-12-08",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.14093",
+      "authors": [
+        {
+          "name": "Chandan Rajah",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "publication_date": "2026-12-08",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.14029",
+      "authors": [
+        {
+          "name": "Yang Zhang",
+          "affiliation": "University of Illinois Urbana-Champaign",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chengquan Guo",
+          "affiliation": "University of Chicago",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qichang Liu",
+          "affiliation": "University of Illinois Urbana-Champaign",
+          "is_corresponding": false
+        },
+        {
+          "name": "Bo Li",
+          "affiliation": "University of Illinois Urbana-Champaign",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable",
+      "publication_date": "2026-12-08",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.13280",
+      "authors": [
+        {
+          "name": "Emily Cheyne",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "publication_date": "2026-12-08",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.13150",
+      "authors": [
+        {
+          "name": "Yicheng Tao",
+          "affiliation": "Carnegie Mellon University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jun Araki",
+          "affiliation": "Robert Bosch (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lukas Lange",
+          "affiliation": "Robert Bosch (United States)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "publication_date": "2026-12-08",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.13658",
+      "authors": [
+        {
+          "name": "Stephen Kiilu",
+          "affiliation": "The University of Texas at Austin",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kimberly L. Ray",
+          "affiliation": "The University of Texas at Austin",
+          "is_corresponding": false
+        },
+        {
+          "name": "Austin J. Leigh",
+          "affiliation": "The University of Texas at Austin",
+          "is_corresponding": false
+        },
+        {
+          "name": "Franco Pestilli",
+          "affiliation": "The University of Texas at Austin",
+          "is_corresponding": false
+        }
+      ]
+    }
+  ]
+}
