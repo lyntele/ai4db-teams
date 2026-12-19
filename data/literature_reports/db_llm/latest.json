@@ -16,45 +16,31 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-19",
   "scan_window": {
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-18"
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19"
   },
   "summary": {
-    "openalex_works_fetched": 1293,
-    "watchlist_matches": 26,
-    "new_researchers_added": 3,
-    "existing_researchers_updated": 1,
-    "industrial_members_added": 0,
+    "openalex_works_fetched": 1268,
+    "watchlist_matches": 22,
+    "new_researchers_added": 1,
+    "existing_researchers_updated": 0,
+    "industrial_members_added": 1,
     "industrial_members_updated": 0,
-    "papers_mapped_to_site_entries": 10,
-    "skipped_due_to_score": 997,
-    "skipped_due_to_venue": 23,
-    "skipped_due_to_focus": 247,
-    "skipped_due_to_institution": 16,
-    "skipped_due_to_role": 24
+    "papers_mapped_to_site_entries": 11,
+    "skipped_due_to_score": 1031,
+    "skipped_due_to_venue": 20,
+    "skipped_due_to_focus": 195,
+    "skipped_due_to_institution": 11,
+    "skipped_due_to_role": 27
   },
   "new_researchers": [
     {
-      "name": "Michael Theologitis",
-      "institution": "University of Washington",
+      "name": "Deepti Raghavan",
+      "institution": "Brown University",
       "tags": [
-        "RAG"
-      ]
-    },
-    {
-      "name": "Chetan Arora",
-      "institution": "Monash University",
-      "tags": [
-        "RAG"
-      ]
-    },
-    {
-      "name": "Daniela Mayumi Ushizima",
-      "institution": "UC Berkeley",
-      "tags": [
-        "RAG"
+        "query-optimization"
       ]
     }
   ],
@@ -140,6 +126,63 @@
           "name": "Sarah Sajedi",
           "affiliation": "Emissions Reduction Alberta",
           "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
+      "publication_date": "2026-12-15",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.23698",
+      "authors": [
+        {
+          "name": "Qiaochu Xing",
+          "affiliation": "University of Oxford",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hanqi Feng",
+          "affiliation": "Carnegie Mellon University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Peng Qiu",
+          "affiliation": "Carnegie Mellon University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chenhao Zhang",
+          "affiliation": "University of Washington",
+          "is_corresponding": false
+        },
+        {
+          "name": "You Fan",
+          "affiliation": "New York University, Carnegie Mellon University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xianyang Chen",
+          "affiliation": "Carnegie Mellon University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mutian Li",
+          "affiliation": "Columbia University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Junqian Zhao",
+          "affiliation": "Chinese Academy of Sciences, Institute of Information Engineering",
+          "is_corresponding": false
+        },
+        {
+          "name": "Barnabás Póczos",
+          "affiliation": "Carnegie Mellon University",
+          "is_corresponding": true
         }
       ]
     },
@@ -299,22 +342,22 @@
       "authors": [
         {
           "name": "Peter Popescu",
-          "affiliation": "John Brown University, Brown Computer Company (United States)",
+          "affiliation": "Brown University",
           "is_corresponding": false
         },
         {
           "name": "Shu Chen",
-          "affiliation": "John Brown University, Brown Computer Company (United States)",
+          "affiliation": "Brown University",
           "is_corresponding": false
         },
         {
           "name": "Uğur Çetintemel",
-          "affiliation": "John Brown University, Brown Computer Company (United States)",
+          "affiliation": "Brown University",
           "is_corresponding": false
         },
         {
           "name": "Deepti Raghavan",
-          "affiliation": "John Brown University, Brown Computer Company (United States)",
+          "affiliation": "Brown University",
           "is_corresponding": false
         }
       ]
@@ -410,7 +453,7 @@
         },
         {
           "name": "Daniela Mayumi Ushizima",
-          "affiliation": "Lawrence Berkeley National Laboratory",
+          "affiliation": "Lawrence Berkeley National Laboratory, University of California, San Francisco",
           "is_corresponding": false
         }
       ]
@@ -901,187 +944,6 @@
         {
           "name": "Ping Wang",
           "affiliation": "Stevens Institute of Technology",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems",
-      "publication_date": "2026-12-11",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.19492",
-      "authors": [
-        {
-          "name": "Junyu Huo",
-          "affiliation": "University of Calgary",
-          "is_corresponding": false
-        },
-        {
-          "name": "Ziad Hamed",
-          "affiliation": "University of Calgary",
-          "is_corresponding": false
-        },
-        {
-          "name": "Armstrong Tita Foundjem",
-          "affiliation": "Polytechnique Montréal",
-          "is_corresponding": false
-        },
-        {
-          "name": "Foutse Khomh",
-          "affiliation": "Polytechnique Montréal",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
-      "publication_date": "2026-12-11",
-      "venue": "arXiv",
-      "tags": [],
-      "relevance_score": 2,
-      "url": "https://arxiv.org/abs/2612.18054",
-      "authors": [
-        {
-          "name": "Xiangcheng Zhan",
-          "affiliation": "",
-          "is_corresponding": true
-        },
-        {
-          "name": "Zile Chen",
-          "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
-      "publication_date": "2026-12-11",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.18709",
-      "authors": [
-        {
-          "name": "Michael Theologitis",
-          "affiliation": "University of Washington",
-          "is_corresponding": true
-        },
-        {
-          "name": "Brooke Fisher",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Haemin Choi",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hoda Ayad",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Dean Light",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Benjamin Newman",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Shuyue Stella Li",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Tanu Mitra",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Dan Mircea Suciu",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yulia Tsvetkov",
-          "affiliation": "University of Washington",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "MalAgent: Explainable Fileless Malware Detection Without Labeled Training Data",
-      "publication_date": "2026-12-11",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.18032",
-      "authors": [
-        {
-          "name": "Nguyen Khanh Son",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Barbara Carminati",
-          "affiliation": "University of Insubria",
-          "is_corresponding": false
-        },
-        {
-          "name": "Elena Ferrari",
-          "affiliation": "University of Insubria",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
-      "publication_date": "2026-12-11",
-      "venue": "arXiv",
-      "tags": [],
-      "relevance_score": 2,
-      "url": "https://arxiv.org/abs/2612.18963",
-      "authors": [
-        {
-          "name": "Sanjay Raghavendra",
-          "affiliation": "",
-          "is_corresponding": true
-        },
-        {
-          "name": "Zefang Liu",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Kushal Chawla",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sangwoo Cho",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Shi-Xiong Zhang",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sambit Sahu",
-          "affiliation": "",
           "is_corresponding": false
         }
       ]
