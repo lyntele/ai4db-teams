@@ -16,35 +16,131 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-19",
+  "run_date": "2026-12-20",
   "scan_window": {
-    "start_date": "2026-12-12",
-    "end_date": "2026-12-19"
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20"
   },
   "summary": {
-    "openalex_works_fetched": 1268,
+    "openalex_works_fetched": 1266,
     "watchlist_matches": 22,
-    "new_researchers_added": 1,
+    "new_researchers_added": 0,
     "existing_researchers_updated": 0,
-    "industrial_members_added": 1,
+    "industrial_members_added": 0,
     "industrial_members_updated": 0,
     "papers_mapped_to_site_entries": 11,
-    "skipped_due_to_score": 1031,
-    "skipped_due_to_venue": 20,
-    "skipped_due_to_focus": 195,
+    "skipped_due_to_score": 1043,
+    "skipped_due_to_venue": 27,
+    "skipped_due_to_focus": 174,
     "skipped_due_to_institution": 11,
     "skipped_due_to_role": 27
   },
-  "new_researchers": [
-    {
-      "name": "Deepti Raghavan",
-      "institution": "Brown University",
-      "tags": [
-        "query-optimization"
-      ]
-    }
-  ],
+  "new_researchers": [],
   "papers": [
+    {
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "publication_date": "2026-12-17",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.48550/arxiv.2612.28456",
+      "authors": [
+        {
+          "name": "Zihang Yu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ruitong Liu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Siyuan Li",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Junyu Lin",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuxuan Tian",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaocen Liu",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lai Wei",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "publication_date": "2026-12-17",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://doi.org/10.48550/arxiv.2612.28288",
+      "authors": [
+        {
+          "name": "Hadi Tavassol",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wujing Xian",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Eric First",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shashir Reddy",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Vahab Mirrokni",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "MohammadHossein Bateni",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "AI-Powered Text-to-SQL System for Large Databases",
+      "publication_date": "2026-12-17",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.48550/arxiv.2612.28376",
+      "authors": [
+        {
+          "name": "Mukesh Kumar Singh",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
     {
       "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
       "publication_date": "2026-12-16",
@@ -240,6 +336,24 @@
           "name": "Maanak Gupta",
           "affiliation": "Tennessee Technological University",
           "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Harness engineering as a capacity substitute for small language models on commodity hardware",
+      "publication_date": "2026-12-15",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL",
+        "data-agents"
+      ],
+      "relevance_score": 4,
+      "url": "https://doi.org/10.48550/arxiv.2612.27703",
+      "authors": [
+        {
+          "name": "Abdüssamet Sökel",
+          "affiliation": "",
+          "is_corresponding": true
         }
       ]
     },
@@ -818,133 +932,6 @@
           "name": "Roger H. French",
           "affiliation": "",
           "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval",
-      "publication_date": "2026-12-12",
-      "venue": "arXiv",
-      "tags": [],
-      "relevance_score": 2,
-      "url": "https://arxiv.org/abs/2612.19826",
-      "authors": [
-        {
-          "name": "Eyal Stolov",
-          "affiliation": "Bar-Ilan University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yoav Goldberg",
-          "affiliation": "Bar-Ilan University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Oren Glickman",
-          "affiliation": "Bar-Ilan University",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Kustodian: Discovering Cloud Telemetry Semantics for Agentic Querying",
-      "publication_date": "2026-12-12",
-      "venue": "arXiv",
-      "tags": [
-        "knowledge-graph",
-        "LLM-DB"
-      ],
-      "relevance_score": 4,
-      "url": "https://arxiv.org/abs/2612.20169",
-      "authors": [
-        {
-          "name": "Lucas Castanheira",
-          "affiliation": "Carnegie Mellon University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Philip A. Bernstein",
-          "affiliation": "Microsoft (United States)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jonathan Mace",
-          "affiliation": "Microsoft (United States)",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs",
-      "publication_date": "2026-12-12",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.20252",
-      "authors": [
-        {
-          "name": "Ayush Agarwal",
-          "affiliation": "Tata Consultancy Services (India)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Ashish Talreja",
-          "affiliation": "Indian Institute of Science Education and Research Pune",
-          "is_corresponding": false
-        },
-        {
-          "name": "Manasi S. Patwardhan",
-          "affiliation": "Tata Consultancy Services (India)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sunita Sarawagi",
-          "affiliation": "Indian Institute of Technology Bombay",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "CHIEF: Cost-Efficient Hybrid Text-to-Query Execution-in-the-loop Framework over EHR Tables and Clinical Notes",
-      "publication_date": "2026-12-12",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.20006",
-      "authors": [
-        {
-          "name": "Wenlong Zhang",
-          "affiliation": "Stevens Institute of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Denghui Zhang",
-          "affiliation": "Stevens Institute of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Lixian Chen",
-          "affiliation": "University of Delaware",
-          "is_corresponding": true
-        },
-        {
-          "name": "Efe Ozkaya",
-          "affiliation": "Icahn School of Medicine at Mount Sinai",
-          "is_corresponding": false
-        },
-        {
-          "name": "Tian Shi",
-          "affiliation": "Exciton Research",
-          "is_corresponding": false
-        },
-        {
-          "name": "Ping Wang",
-          "affiliation": "Stevens Institute of Technology",
-          "is_corresponding": false
         }
       ]
     }
