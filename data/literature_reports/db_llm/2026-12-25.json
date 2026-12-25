@@ -1,0 +1,738 @@
+{
+  "watchlist_id": "db_llm",
+  "watchlist_name": "DB + LLM",
+  "description": "Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.",
+  "search_terms": [
+    "text-to-sql",
+    "nl2sql",
+    "natural language to sql",
+    "sql generation language model",
+    "llm sql",
+    "sql agent",
+    "database llm",
+    "llm database",
+    "database agent",
+    "data agent sql",
+    "schema linking sql",
+    "rag sql"
+  ],
+  "run_date": "2026-12-25",
+  "scan_window": {
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25"
+  },
+  "summary": {
+    "openalex_works_fetched": 400,
+    "watchlist_matches": 22,
+    "new_researchers_added": 4,
+    "existing_researchers_updated": 1,
+    "industrial_members_added": 0,
+    "industrial_members_updated": 0,
+    "papers_mapped_to_site_entries": 6,
+    "skipped_due_to_score": 269,
+    "skipped_due_to_venue": 17,
+    "skipped_due_to_focus": 92,
+    "skipped_due_to_institution": 16,
+    "skipped_due_to_role": 4
+  },
+  "new_researchers": [
+    {
+      "name": "Renyang Liu",
+      "institution": "National University of Singapore",
+      "tags": [
+        "LLM-DB"
+      ]
+    },
+    {
+      "name": "Davood Rafiei",
+      "institution": "University of Alberta",
+      "tags": [
+        "text-to-SQL"
+      ]
+    },
+    {
+      "name": "Senem Işık",
+      "institution": "Stanford University",
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ]
+    },
+    {
+      "name": "Liyan Xu",
+      "institution": "Peking University",
+      "tags": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "Is the Model to Blame? Auditing Column Errors in Text-to-SQL",
+      "publication_date": "2026-12-23",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.38201",
+      "authors": [
+        {
+          "name": "Sepideh Entezari Maleki",
+          "affiliation": "University of Alberta",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mohammadreza Pourreza",
+          "affiliation": "University of Alberta",
+          "is_corresponding": false
+        },
+        {
+          "name": "Davood Rafiei",
+          "affiliation": "University of Alberta",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "IntentGuard: SQL Recovery When the Initial Query Is Wrong",
+      "publication_date": "2026-12-23",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.38209",
+      "authors": [
+        {
+          "name": "Jiaheng Huang",
+          "affiliation": "NVIDIA Shenzhen , China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dingfeng Wang",
+          "affiliation": "NVIDIA Shenzhen , China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Huck Boon Soon",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "From scattered studies to model-ready global datasets: GRAND Explorer, a living community platform for soil nitrous oxide emissions research",
+      "publication_date": "2026-12-23",
+      "venue": "EarthArXiv (California Digital Library)",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.31223/x50z5z",
+      "authors": [
+        {
+          "name": "Ryan Ackett",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Debasish Saha",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+      "publication_date": "2026-12-23",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.38503",
+      "authors": [
+        {
+          "name": "Ashwin Gerard Colaco",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sarvesh Pandey",
+          "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        },
+        {
+          "name": "Vishal Chakraborty",
+          "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sharad Mehrotra",
+          "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.36815",
+      "authors": [
+        {
+          "name": "Yu Wang",
+          "affiliation": "University of Helsinki",
+          "is_corresponding": false
+        },
+        {
+          "name": "Bowen Qin",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinle Wu",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yao Lu",
+          "affiliation": "National University of Singapore",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiaheng Lu",
+          "affiliation": "University of Helsinki",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "lit-acquisition: An Open Multi-source Multilingual Biomedical Literature Acquisition System and Multi-Truth Coverage Study",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.36477",
+      "authors": [
+        {
+          "name": "Zhengshuai Yang",
+          "affiliation": "Hunan Agricultural University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Changyun Li",
+          "affiliation": "Hunan Agricultural University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Guihu Zhao",
+          "affiliation": "Central South University, Xiangya Hospital Central South University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.37492",
+      "authors": [
+        {
+          "name": "Hanqi Su",
+          "affiliation": "University of Maryland, College Park",
+          "is_corresponding": false
+        },
+        {
+          "name": "Chenrui Fan",
+          "affiliation": "University of Maryland, College Park",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jay Lee",
+          "affiliation": "University of Maryland, College Park",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.36221",
+      "authors": [
+        {
+          "name": "Minghui Zhang",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jing He",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tingting Li",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shaowen Yao",
+          "affiliation": "Yunnan University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Renyang Liu",
+          "affiliation": "National University of Singapore, Institute of Data Science",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.36383",
+      "authors": [
+        {
+          "name": "Zhaoyan Hong",
+          "affiliation": "Tencent (China), Renmin University of China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhenghao Ding",
+          "affiliation": "Renmin University of China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Junhao Lan",
+          "affiliation": "Tencent (China), Renmin University of China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinwei Yu",
+          "affiliation": "Tencent (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinyi Zhang",
+          "affiliation": "Renmin University of China",
+          "is_corresponding": true
+        },
+        {
+          "name": "Shuang Liu",
+          "affiliation": "Renmin University of China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shuangqiao Wu",
+          "affiliation": "Tencent (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wei Lu",
+          "affiliation": "Renmin University of China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yun Luo",
+          "affiliation": "Tencent (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaoyong Du",
+          "affiliation": "Renmin University of China",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.36128",
+      "authors": [
+        {
+          "name": "Raaghav Raaj",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shashij Gupta",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dileep Chagam",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.36467",
+      "authors": [
+        {
+          "name": "Yin Zhu",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yifu Liu",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Teng Cao",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Bin Yang",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "A Codebook-Guided LLM Classification Framework for Multi-Tier Supply Chain Mapping using the FactSet Database",
+      "publication_date": "2026-12-22",
+      "venue": "SocArXiv (OSF Preprints)",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.31235/osf.io/gx97r_v1",
+      "authors": [
+        {
+          "name": "Linyi Guo",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "A Codebook-Guided LLM Classification Framework for Multi-Tier Supply Chain Mapping using the FactSet Database",
+      "publication_date": "2026-12-22",
+      "venue": "SocArXiv (OSF Preprints)",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.31235/osf.io/gx97r",
+      "authors": [
+        {
+          "name": "Linyi Guo",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [
+        "RAG",
+        "vector-DB",
+        "LLM-DB"
+      ],
+      "relevance_score": 5,
+      "url": "https://arxiv.org/abs/2612.35915",
+      "authors": [
+        {
+          "name": "Suchitra Roy",
+          "affiliation": "University of New Brunswick",
+          "is_corresponding": false
+        },
+        {
+          "name": "Suprio Ray",
+          "affiliation": "University of New Brunswick",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.35420",
+      "authors": [
+        {
+          "name": "Callin M. Switzer",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Juan Pablo De la Cruz Weinstein",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.33805",
+      "authors": [
+        {
+          "name": "Gene Zhang",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.34841",
+      "authors": [
+        {
+          "name": "Bintao Liu",
+          "affiliation": "Peking University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Liyan Xu",
+          "affiliation": "Peking University",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.35121",
+      "authors": [
+        {
+          "name": "Arsalan Khan",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hamid Alian",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Denghong Liao",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yifei Qi",
+          "affiliation": "University of Waterloo",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xi Chen",
+          "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)",
+      "publication_date": "2026-12-20",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.33421",
+      "authors": [
+        {
+          "name": "Igor G.I. Iwakiri",
+          "affiliation": "Norwegian University of Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Luana P. Queiroz",
+          "affiliation": "Universidade do Porto, Norwegian University of Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rafael B. Loureiro",
+          "affiliation": "University of Surrey",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nuno M. Delgado",
+          "affiliation": "Simoldes Plásticos ,",
+          "is_corresponding": false
+        },
+        {
+          "name": "Amaro Gomes Barreto",
+          "affiliation": "Universidade Federal do Rio de Janeiro",
+          "is_corresponding": false
+        },
+        {
+          "name": "Erick Giovani Sperandio Nascimento",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Idelfonso B. R. Nogueira",
+          "affiliation": "Norwegian University of Science and Technology",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+      "publication_date": "2026-12-19",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.31845",
+      "authors": [
+        {
+          "name": "Senem Işık",
+          "affiliation": "Stanford University",
+          "is_corresponding": true
+        },
+        {
+          "name": "Nina Mishra",
+          "affiliation": "Tel Aviv University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Supriya Nagesh",
+          "affiliation": "Tel Aviv University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Amin Saberi",
+          "affiliation": "Stanford University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tal Wagner",
+          "affiliation": "Tel Aviv University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "publication_date": "2026-12-18",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.31743",
+      "authors": [
+        {
+          "name": "Pranshu Chaurasia",
+          "affiliation": "Data Scientist (Socgen AI) , Societe Generale Global Solution Centre , Bengaluru , India",
+          "is_corresponding": false
+        },
+        {
+          "name": "Bhupati Bhupen SIngh Mohanta",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Rohan Antony Viji",
+          "affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gupta, Praveen Kumar",
+          "affiliation": "R.V. College of Engineering",
+          "is_corresponding": false
+        },
+        {
+          "name": "Adhikari, Nilanjan",
+          "affiliation": "Data Scientist (Socgen AI) , Societe Generale Global Solution Centre , Bengaluru , India",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
+      "publication_date": "2026-12-18",
+      "venue": "arXiv",
+      "tags": [
+        "NL2SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.29801",
+      "authors": [
+        {
+          "name": "Meng-Ju Hsieh",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Suhyung Jang",
+          "affiliation": "Technical University of Munich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sylvain Hellin",
+          "affiliation": "Technical University of Munich",
+          "is_corresponding": false
+        },
+        {
+          "name": "Pei-Yu Wu",
+          "affiliation": "Delft University of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "André Borrmann",
+          "affiliation": "Technical University of Munich",
+          "is_corresponding": false
+        }
+      ]
+    }
+  ]
+}

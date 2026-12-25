@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.1",
-    "last_updated": "2026-12-22"
+    "last_updated": "2026-12-25"
   },
   "researchers": [
     {
@@ -1973,6 +1973,11 @@
           "title": "DAIL-SQL",
           "venue": "",
           "url": ""
+        },
+        {
+          "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36815"
         }
       ],
       "research_group_url": "",
@@ -1983,7 +1988,7 @@
       "contact_history": [],
       "notes": "Salesforce Research DAIL-SQL 作者。",
       "added_date": "2026-03-24",
-      "last_updated": "2026-03-24"
+      "last_updated": "2026-12-25"
     },
     {
       "id": "uid-053",
@@ -37018,6 +37023,154 @@
       "notes": "Auto-discovered from QS #22 school TU Munich via arXiv paper \"Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection\". Please verify homepage and student availability manually.",
       "added_date": "2026-12-22",
       "last_updated": "2026-12-22"
+    },
+    {
+      "id": "uid-993",
+      "name": "Renyang Liu",
+      "type": "faculty",
+      "institution": "NUS",
+      "institution_display_name": "National University of Singapore",
+      "institution_qs_rank": 8,
+      "department": "",
+      "country": "Singapore",
+      "region": "Asia",
+      "position": "",
+      "research_focus": [
+        "LLM-DB"
+      ],
+      "tags": [
+        "LLM-DB"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36221"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #8 school National University of Singapore via arXiv paper \"FlowReasoning: Motion-to-Language Framework for Micro-Expression Recognition with LLMs\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "uid-994",
+      "name": "Davood Rafiei",
+      "type": "faculty",
+      "institution": "QS_UniversityAlberta_3",
+      "institution_display_name": "University of Alberta",
+      "institution_qs_rank": 94,
+      "department": "",
+      "country": "Canada",
+      "region": "North America",
+      "position": "",
+      "research_focus": [
+        "text-to-SQL"
+      ],
+      "tags": [
+        "text-to-SQL"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "Is the Model to Blame? Auditing Column Errors in Text-to-SQL",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.38201"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #94 school University of Alberta via arXiv paper \"Is the Model to Blame? Auditing Column Errors in Text-to-SQL\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "uid-995",
+      "name": "Senem Işık",
+      "type": "faculty",
+      "institution": "Stanford",
+      "institution_display_name": "Stanford University",
+      "institution_qs_rank": 3,
+      "department": "",
+      "country": "USA",
+      "region": "North America",
+      "position": "",
+      "research_focus": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31845"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #3 school Stanford University via arXiv paper \"PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "uid-996",
+      "name": "Liyan Xu",
+      "type": "faculty",
+      "institution": "PKU",
+      "institution_display_name": "Peking University",
+      "institution_qs_rank": 14,
+      "department": "",
+      "country": "China",
+      "region": "Asia",
+      "position": "",
+      "research_focus": [
+        "database systems"
+      ],
+      "tags": [],
+      "homepage": "",
+      "email": "",
+      "google_scholar": "",
+      "notable_papers": [
+        {
+          "title": "Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere",
+          "venue": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34841"
+        }
+      ],
+      "research_group_url": "",
+      "currently_taking_students": false,
+      "admission_chance": "medium",
+      "application_status": "considering",
+      "priority": "medium",
+      "contact_history": [],
+      "notes": "Auto-discovered from QS #14 school Peking University via arXiv paper \"Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere\". Please verify homepage and student availability manually.",
+      "added_date": "2026-12-25",
+      "last_updated": "2026-12-25"
     }
   ]
 }
