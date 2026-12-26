@@ -16,55 +16,145 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "scan_window": {
-    "start_date": "2026-12-18",
-    "end_date": "2026-12-25"
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26"
   },
   "summary": {
-    "openalex_works_fetched": 400,
-    "watchlist_matches": 22,
-    "new_researchers_added": 4,
-    "existing_researchers_updated": 1,
-    "industrial_members_added": 0,
+    "openalex_works_fetched": 1213,
+    "watchlist_matches": 33,
+    "new_researchers_added": 0,
+    "existing_researchers_updated": 0,
+    "industrial_members_added": 6,
     "industrial_members_updated": 0,
     "papers_mapped_to_site_entries": 6,
-    "skipped_due_to_score": 269,
-    "skipped_due_to_venue": 17,
-    "skipped_due_to_focus": 92,
-    "skipped_due_to_institution": 16,
+    "skipped_due_to_score": 883,
+    "skipped_due_to_venue": 26,
+    "skipped_due_to_focus": 271,
+    "skipped_due_to_institution": 27,
     "skipped_due_to_role": 4
   },
-  "new_researchers": [
+  "new_researchers": [],
+  "papers": [
     {
-      "name": "Renyang Liu",
-      "institution": "National University of Singapore",
+      "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
       "tags": [
-        "LLM-DB"
+        "text-to-SQL",
+        "NL2SQL",
+        "schema-linking"
+      ],
+      "relevance_score": 5,
+      "url": "https://arxiv.org/abs/2612.40646",
+      "authors": [
+        {
+          "name": "Cheng Tianyu",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qun Chen",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        }
       ]
     },
     {
-      "name": "Davood Rafiei",
-      "institution": "University of Alberta",
+      "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
       "tags": [
         "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.40621",
+      "authors": [
+        {
+          "name": "Cheng Tianyu",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qun Chen",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        }
       ]
     },
     {
-      "name": "Senem Işık",
-      "institution": "Stanford University",
+      "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization",
+        "knowledge-graph"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.40654",
+      "authors": [
+        {
+          "name": "Jyoti Leeka",
+          "affiliation": "Microsoft (United States)",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
       "tags": [
         "knowledge-graph",
-        "RAG"
+        "RAG",
+        "LLM-DB"
+      ],
+      "relevance_score": 5,
+      "url": "https://arxiv.org/abs/2612.40121",
+      "authors": [
+        {
+          "name": "Yeongji Noh",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mintae Kim",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Youngsub Han",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Byoung-Ki Jeon",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sangyeob Lee",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        }
       ]
     },
     {
-      "name": "Liyan Xu",
-      "institution": "Peking University",
-      "tags": []
-    }
-  ],
-  "papers": [
+      "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.40372",
+      "authors": [
+        {
+          "name": "Anantharaman Janakiraman",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
     {
       "title": "Is the Model to Blame? Auditing Column Errors in Text-to-SQL",
       "publication_date": "2026-12-23",
@@ -131,12 +221,12 @@
       "authors": [
         {
           "name": "Ryan Ackett",
-          "affiliation": "",
+          "affiliation": "National Agricultural Library, University of Tennessee at Knoxville",
           "is_corresponding": false
         },
         {
           "name": "Debasish Saha",
-          "affiliation": "",
+          "affiliation": "University of Tennessee at Knoxville",
           "is_corresponding": false
         }
       ]
@@ -170,6 +260,54 @@
         {
           "name": "Sharad Mehrotra",
           "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.37853",
+      "authors": [
+        {
+          "name": "Thiago B. Pereira",
+          "affiliation": "Instituto Federal do Espírito Santo",
+          "is_corresponding": false
+        },
+        {
+          "name": "Maria Laura P. V. Lima",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Frederico L. Strey",
+          "affiliation": "Intelliway Tecnologia Ltda. Vitória , Brazil",
+          "is_corresponding": false
+        },
+        {
+          "name": "Elaine C. R. de Oliveira",
+          "affiliation": "Intelliway Tecnologia Ltda. Vitória , Brazil",
+          "is_corresponding": false
+        },
+        {
+          "name": "Frederico G. A. Comério",
+          "affiliation": "Intelliway Tecnologia Ltda. Vitória , Brazil",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hilário Oliveira",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Thiago Meireles Paixão",
+          "affiliation": "Instituto Federal do Espírito Santo",
           "is_corresponding": false
         }
       ]
@@ -238,6 +376,36 @@
       ]
     },
     {
+      "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.36222",
+      "authors": [
+        {
+          "name": "Xia Wang",
+          "affiliation": "Vanderbilt University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ziyan An",
+          "affiliation": "Vanderbilt University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Meiyi Ma",
+          "affiliation": "Vanderbilt University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jonathan M. Sprinkle",
+          "affiliation": "Vanderbilt University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
       "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
       "publication_date": "2026-12-22",
       "venue": "arXiv",
@@ -260,6 +428,44 @@
         {
           "name": "Jay Lee",
           "affiliation": "University of Maryland, College Park",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "RAG"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.36676",
+      "authors": [
+        {
+          "name": "Zahra Bayramli",
+          "affiliation": "State Oil Company of Azerbaijan Republic (Azerbaijan)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Elvin Mammadov",
+          "affiliation": "State Oil Company of Azerbaijan Republic (Azerbaijan)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ilhama Novruzova",
+          "affiliation": "State Oil Company of Azerbaijan Republic (Azerbaijan)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kamila Aliyeva",
+          "affiliation": "State Oil Company of Azerbaijan Republic (Azerbaijan)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mirakram Aghalarov",
+          "affiliation": "State Oil Company of Azerbaijan Republic (Azerbaijan)",
           "is_corresponding": false
         }
       ]
@@ -298,6 +504,33 @@
           "name": "Renyang Liu",
           "affiliation": "National University of Singapore, Institute of Data Science",
           "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Efficient Datalog Processing in Recursive SQL",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.37274",
+      "authors": [
+        {
+          "name": "Amir Shaikhha",
+          "affiliation": "Technische Universität Darmstadt, Hessian Center for Artificial Intelligence",
+          "is_corresponding": false
+        },
+        {
+          "name": "Anna Herlihy",
+          "affiliation": "École Polytechnique Fédérale de Lausanne",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hung Ngo",
+          "affiliation": "RelationalAI United States",
+          "is_corresponding": false
         }
       ]
     },
@@ -431,7 +664,7 @@
         "LLM-DB"
       ],
       "relevance_score": 3,
-      "url": "https://doi.org/10.31235/osf.io/gx97r_v1",
+      "url": "https://doi.org/10.31235/osf.io/gx97r",
       "authors": [
         {
           "name": "Linyi Guo",
@@ -448,7 +681,7 @@
         "LLM-DB"
       ],
       "relevance_score": 3,
-      "url": "https://doi.org/10.31235/osf.io/gx97r",
+      "url": "https://doi.org/10.31235/osf.io/gx97r_v1",
       "authors": [
         {
           "name": "Linyi Guo",
@@ -477,6 +710,33 @@
         {
           "name": "Suprio Ray",
           "affiliation": "University of New Brunswick",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.35226",
+      "authors": [
+        {
+          "name": "Iván del Pino",
+          "affiliation": "",
+          "is_corresponding": true
+        },
+        {
+          "name": "Anaís Garrell",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Alberto Sanfeliu",
+          "affiliation": "",
           "is_corresponding": false
         }
       ]
@@ -515,6 +775,43 @@
           "name": "Gene Zhang",
           "affiliation": "",
           "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Fusion.BiTab: Scalable Integration of Bi-dimensional Tables",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.35320",
+      "authors": [
+        {
+          "name": "Gyanendra Shrestha",
+          "affiliation": "Florida State University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sai Ganesh Akula",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Todor Ivanov",
+          "affiliation": "Florida State University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Anna L. Pyayt",
+          "affiliation": "University of South Florida",
+          "is_corresponding": false
+        },
+        {
+          "name": "Michael N. Gubanov",
+          "affiliation": "Florida State University",
+          "is_corresponding": false
         }
       ]
     },
@@ -571,6 +868,58 @@
         {
           "name": "Xi Chen",
           "affiliation": "Huawei Technologies (China)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.34231",
+      "authors": [
+        {
+          "name": "Sojung Lucia Kim",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hyungil Lee",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Joonmo Ahn",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
+      "publication_date": "2026-12-20",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.33110",
+      "authors": [
+        {
+          "name": "Farid Feyzi",
+          "affiliation": "University of Guilan",
+          "is_corresponding": true
+        },
+        {
+          "name": "Elaheh Moharamkhani",
+          "affiliation": "University of Guilan",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hirad Azarnoush",
+          "affiliation": "University of Guilan",
           "is_corresponding": false
         }
       ]
@@ -656,80 +1005,6 @@
         {
           "name": "Tal Wagner",
           "affiliation": "Tel Aviv University",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-      "publication_date": "2026-12-18",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.31743",
-      "authors": [
-        {
-          "name": "Pranshu Chaurasia",
-          "affiliation": "Data Scientist (Socgen AI) , Societe Generale Global Solution Centre , Bengaluru , India",
-          "is_corresponding": false
-        },
-        {
-          "name": "Bhupati Bhupen SIngh Mohanta",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Rohan Antony Viji",
-          "affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
-          "is_corresponding": false
-        },
-        {
-          "name": "Gupta, Praveen Kumar",
-          "affiliation": "R.V. College of Engineering",
-          "is_corresponding": false
-        },
-        {
-          "name": "Adhikari, Nilanjan",
-          "affiliation": "Data Scientist (Socgen AI) , Societe Generale Global Solution Centre , Bengaluru , India",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
-      "publication_date": "2026-12-18",
-      "venue": "arXiv",
-      "tags": [
-        "NL2SQL"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.29801",
-      "authors": [
-        {
-          "name": "Meng-Ju Hsieh",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Suhyung Jang",
-          "affiliation": "Technical University of Munich",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sylvain Hellin",
-          "affiliation": "Technical University of Munich",
-          "is_corresponding": false
-        },
-        {
-          "name": "Pei-Yu Wu",
-          "affiliation": "Delft University of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "André Borrmann",
-          "affiliation": "Technical University of Munich",
           "is_corresponding": false
         }
       ]

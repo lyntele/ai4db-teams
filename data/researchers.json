@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.1",
-    "last_updated": "2026-12-25"
+    "last_updated": "2026-12-26"
   },
   "researchers": [
     {
@@ -1840,6 +1840,36 @@
           "position": "Researcher",
           "homepage": "",
           "notes": "由 1 篇相关论文作者回填，示例论文：\"SQLGovernor: An LLM-Powered Framework for SQL Lifecycle Governance\" (Proceedings of the VLDB Endowment)。"
+        },
+        {
+          "name": "Zhaoyan Hong",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations\" (arXiv)。"
+        },
+        {
+          "name": "Junhao Lan",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations\" (arXiv)。"
+        },
+        {
+          "name": "Shuangqiao Wu",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations\" (arXiv)。"
+        },
+        {
+          "name": "Xinwei Yu",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations\" (arXiv)。"
+        },
+        {
+          "name": "Yun Luo",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations\" (arXiv)。"
         }
       ],
       "currently_taking_students": false,
@@ -1849,7 +1879,7 @@
       "contact_history": [],
       "notes": "腾讯 AI Lab 旧 NLP 入口已失效，成员优先按近年相关论文的 Tencent AI Lab 作者回填。",
       "added_date": "2026-03-24",
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-26"
     },
     {
       "id": "uid-049",
@@ -2319,7 +2349,7 @@
       "contact_history": [],
       "notes": "Microsoft Research Redmond NL2SQL 方向。",
       "added_date": "2026-03-24",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-26",
       "members": [
         {
           "name": "Qian Liu",
@@ -2545,6 +2575,12 @@
         },
         {
           "name": "Xiaoke Huang",
+          "position": "Researcher",
+          "homepage": "",
+          "notes": "由 1 篇相关论文作者回填，示例论文：\"HealthAgentBench: A Unified Benchmark Suite of Realistic Agentic Healthcare Environments for Challenging Frontier AI Agents\" (arXiv)。"
+        },
+        {
+          "name": "Cliff R. Wong",
           "position": "Researcher",
           "homepage": "",
           "notes": "由 1 篇相关论文作者回填，示例论文：\"HealthAgentBench: A Unified Benchmark Suite of Realistic Agentic Healthcare Environments for Challenging Frontier AI Agents\" (arXiv)。"
