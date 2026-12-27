@@ -16,24 +16,24 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-26",
+  "run_date": "2026-12-27",
   "scan_window": {
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26"
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27"
   },
   "summary": {
-    "openalex_works_fetched": 1213,
-    "watchlist_matches": 33,
+    "openalex_works_fetched": 1226,
+    "watchlist_matches": 36,
     "new_researchers_added": 0,
     "existing_researchers_updated": 0,
-    "industrial_members_added": 6,
+    "industrial_members_added": 0,
     "industrial_members_updated": 0,
-    "papers_mapped_to_site_entries": 6,
-    "skipped_due_to_score": 883,
-    "skipped_due_to_venue": 26,
-    "skipped_due_to_focus": 271,
-    "skipped_due_to_institution": 27,
-    "skipped_due_to_role": 4
+    "papers_mapped_to_site_entries": 7,
+    "skipped_due_to_score": 901,
+    "skipped_due_to_venue": 21,
+    "skipped_due_to_focus": 268,
+    "skipped_due_to_institution": 29,
+    "skipped_due_to_role": 6
   },
   "new_researchers": [],
   "papers": [
@@ -102,6 +102,80 @@
       ]
     },
     {
+      "title": "Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.41206",
+      "authors": [
+        {
+          "name": "Zhiyang Niu",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shirong Cai",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Weinan Zhang",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shuhan Qi",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiajia Zhang",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "REFINE: RAG-based LLM Framework for Network Configuration",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.41101",
+      "authors": [
+        {
+          "name": "Geovanny Palomino Roldan",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "V. S. Sai Rama Krishna Komanduri",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yao Sun",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ziqian Dong",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Roberto Rojas‐Cessa",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
       "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
       "publication_date": "2026-12-24",
       "venue": "arXiv",
@@ -152,6 +226,190 @@
           "name": "Anantharaman Janakiraman",
           "affiliation": "",
           "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.41344",
+      "authors": [
+        {
+          "name": "Tyler Morris",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        },
+        {
+          "name": "Carter Whitworth",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jennifer Lynn Martindale-Adams",
+          "affiliation": "University of Tennessee Health Science Center",
+          "is_corresponding": false
+        },
+        {
+          "name": "Linda Olivia Nichols",
+          "affiliation": "University of Tennessee Health Science Center",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sharon Bowland",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yunhe Feng",
+          "affiliation": "University of North Texas",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaopeng Zhao",
+          "affiliation": "University of Mississippi",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenjun Zhou",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.40791",
+      "authors": [
+        {
+          "name": "Ren Iwayama",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuki Ikarashi",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Naoki Kurokawa",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "James N. Hilfiker",
+          "affiliation": "J.A. Woollam Company (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takuya Matsui",
+          "affiliation": "Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hitoshi Sai",
+          "affiliation": "Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takumi Oka",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takashi Koida",
+          "affiliation": "Research Institute for Energy Efficient Technologies, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Manuela Schiek",
+          "affiliation": "Johannes Kepler University of Linz",
+          "is_corresponding": false
+        },
+        {
+          "name": "Akihiro Baba",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sota Kikuchi",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kosei Kushida",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Issei Watanabe",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shunsuke Banno",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tomoya Ohashi",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiro Nishinaga",
+          "affiliation": "Waseda University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jyunya Takashima",
+          "affiliation": "J.A. Woollam Japan Co., Inc. , Fujibuilding 2F , 5-22-9 Ogikubo , Suginami-ku , Tokyo , 167-0051 , Japan",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takuji Maekawa",
+          "affiliation": "ROHM",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hitoshi Tampo",
+          "affiliation": "Research Institute for Energy Efficient Technologies, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takayuki Nagai",
+          "affiliation": "MDX Research Center for Element Strategy",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kota Hanzawa",
+          "affiliation": "Institute of Integrated Research, Institute of Science Tokyo, Materials & Structures Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hidenori Hiramatsu",
+          "affiliation": "Institute of Integrated Research, Institute of Science Tokyo, Materials & Structures Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hideo Hosono",
+          "affiliation": "Korea University, MDX Research Center for Element Strategy",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hiroyuki Fujiwara",
+          "affiliation": "",
+          "is_corresponding": false
         }
       ]
     },
@@ -260,6 +518,38 @@
         {
           "name": "Sharad Mehrotra",
           "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents",
+      "publication_date": "2026-12-22",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.40789",
+      "authors": [
+        {
+          "name": "Yixing Dai",
+          "affiliation": "The University of Sydney",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xinghai Wei",
+          "affiliation": "Beijing University of Posts and Telecommunications",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ruixi Yu",
+          "affiliation": "Sinopec (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hecheng Cai",
+          "affiliation": "Sichuan University",
           "is_corresponding": false
         }
       ]
@@ -715,33 +1005,6 @@
       ]
     },
     {
-      "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
-      "publication_date": "2026-12-21",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.35226",
-      "authors": [
-        {
-          "name": "Iván del Pino",
-          "affiliation": "",
-          "is_corresponding": true
-        },
-        {
-          "name": "Anaís Garrell",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Alberto Sanfeliu",
-          "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
       "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
       "publication_date": "2026-12-21",
       "venue": "arXiv",
@@ -967,44 +1230,6 @@
         {
           "name": "Idelfonso B. R. Nogueira",
           "affiliation": "Norwegian University of Science and Technology",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
-      "publication_date": "2026-12-19",
-      "venue": "arXiv",
-      "tags": [
-        "knowledge-graph",
-        "RAG"
-      ],
-      "relevance_score": 4,
-      "url": "https://arxiv.org/abs/2612.31845",
-      "authors": [
-        {
-          "name": "Senem Işık",
-          "affiliation": "Stanford University",
-          "is_corresponding": true
-        },
-        {
-          "name": "Nina Mishra",
-          "affiliation": "Tel Aviv University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Supriya Nagesh",
-          "affiliation": "Tel Aviv University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Amin Saberi",
-          "affiliation": "Stanford University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Tal Wagner",
-          "affiliation": "Tel Aviv University",
           "is_corresponding": false
         }
       ]
