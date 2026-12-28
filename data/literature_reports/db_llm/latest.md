@@ -1,23 +1,23 @@
 # DB + LLM Daily Literature Watch
 
-- Run date: 2026-12-27
-- Scan window: 2026-12-20 to 2026-12-27
+- Run date: 2026-12-28
+- Scan window: 2026-12-21 to 2026-12-28
 - Watchlist id: `db_llm`
 - Scope: Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.
 
 ## Summary
 
-- OpenAlex works fetched: 1226
-- Works matching this watchlist: 36
+- OpenAlex works fetched: 1235
+- Works matching this watchlist: 35
 - New researchers added to site: 0
 - Existing researchers updated: 0
 - Industrial team members added: 0
 - Industrial team members updated: 0
 - Papers that mapped to site entries: 7
-- Skipped by relevance score: 901
-- Skipped by venue: 21
-- Skipped by DB+LLM focus filter: 268
-- Skipped by institution matching: 29
+- Skipped by relevance score: 948
+- Skipped by venue: 22
+- Skipped by DB+LLM focus filter: 230
+- Skipped by institution matching: 28
 - Skipped by author-role guardrail: 6
 
 ## Matched Papers
@@ -182,4 +182,4 @@
 - URL: https://arxiv.org/abs/2612.36676
 - Authors: Zahra Bayramli (State Oil Company of Azerbaijan Republic (Azerbaijan)); Elvin Mammadov (State Oil Company of Azerbaijan Republic (Azerbaijan)); Ilhama Novruzova (State Oil Company of Azerbaijan Republic (Azerbaijan)); Kamila Aliyeva (State Oil Company of Azerbaijan Republic (Azerbaijan)); Mirakram Aghalarov (State Oil Company of Azerbaijan Republic (Azerbaijan))
 
-_Omitted 16 additional matched papers from the markdown report to keep it readable._
+_Omitted 15 additional matched papers from the markdown report to keep it readable._

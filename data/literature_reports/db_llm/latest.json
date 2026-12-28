@@ -16,23 +16,23 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-27",
+  "run_date": "2026-12-28",
   "scan_window": {
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-27"
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-28"
   },
   "summary": {
-    "openalex_works_fetched": 1226,
-    "watchlist_matches": 36,
+    "openalex_works_fetched": 1235,
+    "watchlist_matches": 35,
     "new_researchers_added": 0,
     "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
     "papers_mapped_to_site_entries": 7,
-    "skipped_due_to_score": 901,
-    "skipped_due_to_venue": 21,
-    "skipped_due_to_focus": 268,
-    "skipped_due_to_institution": 29,
+    "skipped_due_to_score": 948,
+    "skipped_due_to_venue": 22,
+    "skipped_due_to_focus": 230,
+    "skipped_due_to_institution": 28,
     "skipped_due_to_role": 6
   },
   "new_researchers": [],
@@ -1005,6 +1005,33 @@
       ]
     },
     {
+      "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+      "publication_date": "2026-12-21",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.35226",
+      "authors": [
+        {
+          "name": "Iván del Pino",
+          "affiliation": "",
+          "is_corresponding": true
+        },
+        {
+          "name": "Anaís Garrell",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Alberto Sanfeliu",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
       "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
       "publication_date": "2026-12-21",
       "venue": "arXiv",
@@ -1158,78 +1185,6 @@
         {
           "name": "Joonmo Ahn",
           "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
-      "publication_date": "2026-12-20",
-      "venue": "arXiv",
-      "tags": [],
-      "relevance_score": 2,
-      "url": "https://arxiv.org/abs/2612.33110",
-      "authors": [
-        {
-          "name": "Farid Feyzi",
-          "affiliation": "University of Guilan",
-          "is_corresponding": true
-        },
-        {
-          "name": "Elaheh Moharamkhani",
-          "affiliation": "University of Guilan",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hirad Azarnoush",
-          "affiliation": "University of Guilan",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)",
-      "publication_date": "2026-12-20",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.33421",
-      "authors": [
-        {
-          "name": "Igor G.I. Iwakiri",
-          "affiliation": "Norwegian University of Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Luana P. Queiroz",
-          "affiliation": "Universidade do Porto, Norwegian University of Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Rafael B. Loureiro",
-          "affiliation": "University of Surrey",
-          "is_corresponding": false
-        },
-        {
-          "name": "Nuno M. Delgado",
-          "affiliation": "Simoldes Plásticos ,",
-          "is_corresponding": false
-        },
-        {
-          "name": "Amaro Gomes Barreto",
-          "affiliation": "Universidade Federal do Rio de Janeiro",
-          "is_corresponding": false
-        },
-        {
-          "name": "Erick Giovani Sperandio Nascimento",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Idelfonso B. R. Nogueira",
-          "affiliation": "Norwegian University of Science and Technology",
           "is_corresponding": false
         }
       ]
