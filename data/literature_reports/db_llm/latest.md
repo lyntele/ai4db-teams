@@ -1,24 +1,24 @@
 # DB + LLM Daily Literature Watch
 
-- Run date: 2026-12-29
-- Scan window: 2026-12-22 to 2026-12-29
+- Run date: 2026-12-30
+- Scan window: 2026-12-23 to 2026-12-30
 - Watchlist id: `db_llm`
 - Scope: Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.
 
 ## Summary
 
-- OpenAlex works fetched: 1201
-- Works matching this watchlist: 27
+- OpenAlex works fetched: 1181
+- Works matching this watchlist: 15
 - New researchers added to site: 0
 - Existing researchers updated: 0
 - Industrial team members added: 0
 - Industrial team members updated: 0
-- Papers that mapped to site entries: 6
-- Skipped by relevance score: 971
-- Skipped by venue: 20
-- Skipped by DB+LLM focus filter: 183
-- Skipped by institution matching: 21
-- Skipped by author-role guardrail: 6
+- Papers that mapped to site entries: 2
+- Skipped by relevance score: 976
+- Skipped by venue: 19
+- Skipped by DB+LLM focus filter: 171
+- Skipped by institution matching: 13
+- Skipped by author-role guardrail: 3
 
 ## Matched Papers
 
@@ -86,7 +86,15 @@
 - URL: https://arxiv.org/abs/2612.41344
 - Authors: Tyler Morris (University of Tennessee at Knoxville); Carter Whitworth (University of Tennessee at Knoxville); Jennifer Lynn Martindale-Adams (University of Tennessee Health Science Center); Linda Olivia Nichols (University of Tennessee Health Science Center); Sharon Bowland (University of Tennessee at Knoxville); Yunhe Feng (University of North Texas); Xiaopeng Zhao (University of Mississippi); Wenjun Zhou (University of Tennessee at Knoxville)
 
-### 9. A fully autonomous ellipsometry AI scientist capable of scientific decision-making
+### 9. AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement
+- Publication date: 2026-12-24
+- Venue: arXiv
+- Tags: text-to-SQL
+- Relevance score: 3
+- URL: https://arxiv.org/abs/2612.41495
+- Authors: Rongguang Wang; Zheng Wang; Yewen Wang; Tao Sheng; Sujith Ravi; Dan Roth
+
+### 10. A fully autonomous ellipsometry AI scientist capable of scientific decision-making
 - Publication date: 2026-12-24
 - Venue: arXiv
 - Tags: LLM-DB
@@ -94,7 +102,15 @@
 - URL: https://arxiv.org/abs/2612.40791
 - Authors: Ren Iwayama (Gifu University); Yuki Ikarashi (Gifu University); Naoki Kurokawa (Gifu University); James N. Hilfiker (J.A. Woollam Company (United States)); Takuya Matsui (Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology); Hitoshi Sai (Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology); Takumi Oka (Gifu University); Takashi Koida (Research Institute for Energy Efficient Technologies, National Institute of Advanced Industrial Science and Technology); Manuela Schiek (Johannes Kepler University of Linz); Akihiro Baba (Gifu University); Sota Kikuchi (Gifu University); Kosei Kushida (Gifu University)
 
-### 10. Is the Model to Blame? Auditing Column Errors in Text-to-SQL
+### 11. SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval
+- Publication date: 2026-12-23
+- Venue: arXiv
+- Tags: none
+- Relevance score: 2
+- URL: https://arxiv.org/abs/2612.38192
+- Authors: Yuanmin Tang (Chinese Academy of Sciences, Institute of Information Engineering); Lin Li (Alibaba Group (China)); Yang Du (Alibaba Group (China)); Yuan Gao (Alibaba Group (China)); Massimiliano Mancini (University of Trento); Jun Song (Alibaba Group (China)); Gaopeng Gou (Chinese Academy of Sciences, Institute of Information Engineering); Gang Xiong (Chinese Academy of Sciences, Institute of Information Engineering); Meikang Qiu (Augusta University); Cheng Yu (Alibaba Group (China)); Bo Zheng (Alibaba Group (China))
+
+### 12. Is the Model to Blame? Auditing Column Errors in Text-to-SQL
 - Publication date: 2026-12-23
 - Venue: arXiv
 - Tags: text-to-SQL
@@ -102,7 +118,7 @@
 - URL: https://arxiv.org/abs/2612.38201
 - Authors: Sepideh Entezari Maleki (University of Alberta); Mohammadreza Pourreza (University of Alberta); Davood Rafiei (University of Alberta)
 
-### 11. IntentGuard: SQL Recovery When the Initial Query Is Wrong
+### 13. IntentGuard: SQL Recovery When the Initial Query Is Wrong
 - Publication date: 2026-12-23
 - Venue: arXiv
 - Tags: LLM-DB
@@ -110,7 +126,7 @@
 - URL: https://arxiv.org/abs/2612.38209
 - Authors: Jiaheng Huang (NVIDIA Shenzhen , China); Dingfeng Wang (NVIDIA Shenzhen , China); Huck Boon Soon
 
-### 12. From scattered studies to model-ready global datasets: GRAND Explorer, a living community platform for soil nitrous oxide emissions research
+### 14. From scattered studies to model-ready global datasets: GRAND Explorer, a living community platform for soil nitrous oxide emissions research
 - Publication date: 2026-12-23
 - Venue: EarthArXiv (California Digital Library)
 - Tags: LLM-DB
@@ -118,68 +134,10 @@
 - URL: https://doi.org/10.31223/x50z5z
 - Authors: Ryan Ackett (National Agricultural Library, University of Tennessee at Knoxville); Debasish Saha (University of Tennessee at Knoxville)
 
-### 13. Farsight: A Database-Native Framework for LLM-Backed Query Processing
+### 15. Farsight: A Database-Native Framework for LLM-Backed Query Processing
 - Publication date: 2026-12-23
 - Venue: arXiv
 - Tags: query-optimization, LLM-DB
 - Relevance score: 4
 - URL: https://arxiv.org/abs/2612.38503
 - Authors: Ashwin Gerard Colaco; Sarvesh Pandey (University of California, Irvine); Vishal Chakraborty (University of California, Irvine); Sharad Mehrotra (University of California, Irvine)
-
-### 14. Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents
-- Publication date: 2026-12-22
-- Venue: arXiv
-- Tags: RAG
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.40789
-- Authors: Yixing Dai (The University of Sydney); Xinghai Wei (Beijing University of Posts and Telecommunications); Ruixi Yu (Sinopec (China)); Hecheng Cai (Sichuan University)
-
-### 15. Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions
-- Publication date: 2026-12-22
-- Venue: arXiv
-- Tags: knowledge-graph, RAG
-- Relevance score: 4
-- URL: https://arxiv.org/abs/2612.37853
-- Authors: Thiago B. Pereira (Instituto Federal do Espírito Santo); Maria Laura P. V. Lima; Frederico L. Strey (Intelliway Tecnologia Ltda. Vitória , Brazil); Elaine C. R. de Oliveira (Intelliway Tecnologia Ltda. Vitória , Brazil); Frederico G. A. Comério (Intelliway Tecnologia Ltda. Vitória , Brazil); Hilário Oliveira; Thiago Meireles Paixão (Instituto Federal do Espírito Santo)
-
-### 16. Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers
-- Publication date: 2026-12-22
-- Venue: arXiv
-- Tags: knowledge-graph, LLM-DB
-- Relevance score: 4
-- URL: https://arxiv.org/abs/2612.36815
-- Authors: Yu Wang (University of Helsinki); Bowen Qin (National University of Singapore); Xinle Wu (National University of Singapore); Yao Lu (National University of Singapore); Jiaheng Lu (University of Helsinki)
-
-### 17. lit-acquisition: An Open Multi-source Multilingual Biomedical Literature Acquisition System and Multi-Truth Coverage Study
-- Publication date: 2026-12-22
-- Venue: arXiv
-- Tags: none
-- Relevance score: 2
-- URL: https://arxiv.org/abs/2612.36477
-- Authors: Zhengshuai Yang (Hunan Agricultural University); Changyun Li (Hunan Agricultural University); Guihu Zhao (Central South University, Xiangya Hospital Central South University)
-
-### 18. Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval
-- Publication date: 2026-12-22
-- Venue: arXiv
-- Tags: none
-- Relevance score: 2
-- URL: https://arxiv.org/abs/2612.36222
-- Authors: Xia Wang (Vanderbilt University); Ziyan An (Vanderbilt University); Meiyi Ma (Vanderbilt University); Jonathan M. Sprinkle (Vanderbilt University)
-
-### 19. HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering
-- Publication date: 2026-12-22
-- Venue: arXiv
-- Tags: RAG
-- Relevance score: 3
-- URL: https://arxiv.org/abs/2612.37492
-- Authors: Hanqi Su (University of Maryland, College Park); Chenrui Fan (University of Maryland, College Park); Jay Lee (University of Maryland, College Park)
-
-### 20. GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings
-- Publication date: 2026-12-22
-- Venue: arXiv
-- Tags: knowledge-graph, RAG
-- Relevance score: 4
-- URL: https://arxiv.org/abs/2612.36676
-- Authors: Zahra Bayramli (State Oil Company of Azerbaijan Republic (Azerbaijan)); Elvin Mammadov (State Oil Company of Azerbaijan Republic (Azerbaijan)); Ilhama Novruzova (State Oil Company of Azerbaijan Republic (Azerbaijan)); Kamila Aliyeva (State Oil Company of Azerbaijan Republic (Azerbaijan)); Mirakram Aghalarov (State Oil Company of Azerbaijan Republic (Azerbaijan))
-
-_Omitted 7 additional matched papers from the markdown report to keep it readable._

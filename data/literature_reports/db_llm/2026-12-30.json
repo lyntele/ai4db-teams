@@ -1,0 +1,633 @@
+{
+  "watchlist_id": "db_llm",
+  "watchlist_name": "DB + LLM",
+  "description": "Daily watchlist for DB+LLM papers, especially NL2SQL, SQL generation, data agents, schema linking, and LLM-assisted database workflows.",
+  "search_terms": [
+    "text-to-sql",
+    "nl2sql",
+    "natural language to sql",
+    "sql generation language model",
+    "llm sql",
+    "sql agent",
+    "database llm",
+    "llm database",
+    "database agent",
+    "data agent sql",
+    "schema linking sql",
+    "rag sql"
+  ],
+  "run_date": "2026-12-30",
+  "scan_window": {
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-30"
+  },
+  "summary": {
+    "openalex_works_fetched": 1181,
+    "watchlist_matches": 15,
+    "new_researchers_added": 0,
+    "existing_researchers_updated": 0,
+    "industrial_members_added": 0,
+    "industrial_members_updated": 0,
+    "papers_mapped_to_site_entries": 2,
+    "skipped_due_to_score": 976,
+    "skipped_due_to_venue": 19,
+    "skipped_due_to_focus": 171,
+    "skipped_due_to_institution": 13,
+    "skipped_due_to_role": 3
+  },
+  "new_researchers": [],
+  "papers": [
+    {
+      "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL",
+        "NL2SQL",
+        "schema-linking"
+      ],
+      "relevance_score": 5,
+      "url": "https://arxiv.org/abs/2612.40646",
+      "authors": [
+        {
+          "name": "Cheng Tianyu",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qun Chen",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.40621",
+      "authors": [
+        {
+          "name": "Cheng Tianyu",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qun Chen",
+          "affiliation": "Northwestern Polytechnical University",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization",
+        "knowledge-graph"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.40654",
+      "authors": [
+        {
+          "name": "Jyoti Leeka",
+          "affiliation": "Microsoft (United States)",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.41206",
+      "authors": [
+        {
+          "name": "Zhiyang Niu",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shirong Cai",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Weinan Zhang",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shuhan Qi",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiajia Zhang",
+          "affiliation": "Harbin Institute of Technology",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "REFINE: RAG-based LLM Framework for Network Configuration",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.41101",
+      "authors": [
+        {
+          "name": "Geovanny Palomino Roldan",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "V. S. Sai Rama Krishna Komanduri",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yao Sun",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ziqian Dong",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Roberto Rojas‐Cessa",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "knowledge-graph",
+        "RAG",
+        "LLM-DB"
+      ],
+      "relevance_score": 5,
+      "url": "https://arxiv.org/abs/2612.40121",
+      "authors": [
+        {
+          "name": "Yeongji Noh",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mintae Kim",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Youngsub Han",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Byoung-Ki Jeon",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sangyeob Lee",
+          "affiliation": "LG (South Korea)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.40372",
+      "authors": [
+        {
+          "name": "Anantharaman Janakiraman",
+          "affiliation": "",
+          "is_corresponding": true
+        }
+      ]
+    },
+    {
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.41344",
+      "authors": [
+        {
+          "name": "Tyler Morris",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        },
+        {
+          "name": "Carter Whitworth",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jennifer Lynn Martindale-Adams",
+          "affiliation": "University of Tennessee Health Science Center",
+          "is_corresponding": false
+        },
+        {
+          "name": "Linda Olivia Nichols",
+          "affiliation": "University of Tennessee Health Science Center",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sharon Bowland",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yunhe Feng",
+          "affiliation": "University of North Texas",
+          "is_corresponding": false
+        },
+        {
+          "name": "Xiaopeng Zhao",
+          "affiliation": "University of Mississippi",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenjun Zhou",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.41495",
+      "authors": [
+        {
+          "name": "Rongguang Wang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zheng Wang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yewen Wang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tao Sheng",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sujith Ravi",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dan Roth",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
+      "publication_date": "2026-12-24",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.40791",
+      "authors": [
+        {
+          "name": "Ren Iwayama",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuki Ikarashi",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Naoki Kurokawa",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "James N. Hilfiker",
+          "affiliation": "J.A. Woollam Company (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takuya Matsui",
+          "affiliation": "Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hitoshi Sai",
+          "affiliation": "Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takumi Oka",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takashi Koida",
+          "affiliation": "Research Institute for Energy Efficient Technologies, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Manuela Schiek",
+          "affiliation": "Johannes Kepler University of Linz",
+          "is_corresponding": false
+        },
+        {
+          "name": "Akihiro Baba",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sota Kikuchi",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kosei Kushida",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Issei Watanabe",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shunsuke Banno",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Tomoya Ohashi",
+          "affiliation": "Gifu University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jiro Nishinaga",
+          "affiliation": "Waseda University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jyunya Takashima",
+          "affiliation": "J.A. Woollam Japan Co., Inc. , Fujibuilding 2F , 5-22-9 Ogikubo , Suginami-ku , Tokyo , 167-0051 , Japan",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takuji Maekawa",
+          "affiliation": "ROHM",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hitoshi Tampo",
+          "affiliation": "Research Institute for Energy Efficient Technologies, National Institute of Advanced Industrial Science and Technology",
+          "is_corresponding": false
+        },
+        {
+          "name": "Takayuki Nagai",
+          "affiliation": "MDX Research Center for Element Strategy",
+          "is_corresponding": false
+        },
+        {
+          "name": "Kota Hanzawa",
+          "affiliation": "Institute of Integrated Research, Institute of Science Tokyo, Materials & Structures Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hidenori Hiramatsu",
+          "affiliation": "Institute of Integrated Research, Institute of Science Tokyo, Materials & Structures Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hideo Hosono",
+          "affiliation": "Korea University, MDX Research Center for Element Strategy",
+          "is_corresponding": false
+        },
+        {
+          "name": "Hiroyuki Fujiwara",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval",
+      "publication_date": "2026-12-23",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.38192",
+      "authors": [
+        {
+          "name": "Yuanmin Tang",
+          "affiliation": "Chinese Academy of Sciences, Institute of Information Engineering",
+          "is_corresponding": false
+        },
+        {
+          "name": "Lin Li",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yang Du",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuan Gao",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Massimiliano Mancini",
+          "affiliation": "University of Trento",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jun Song",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gaopeng Gou",
+          "affiliation": "Chinese Academy of Sciences, Institute of Information Engineering",
+          "is_corresponding": false
+        },
+        {
+          "name": "Gang Xiong",
+          "affiliation": "Chinese Academy of Sciences, Institute of Information Engineering",
+          "is_corresponding": false
+        },
+        {
+          "name": "Meikang Qiu",
+          "affiliation": "Augusta University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Cheng Yu",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Bo Zheng",
+          "affiliation": "Alibaba Group (China)",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Is the Model to Blame? Auditing Column Errors in Text-to-SQL",
+      "publication_date": "2026-12-23",
+      "venue": "arXiv",
+      "tags": [
+        "text-to-SQL"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.38201",
+      "authors": [
+        {
+          "name": "Sepideh Entezari Maleki",
+          "affiliation": "University of Alberta",
+          "is_corresponding": false
+        },
+        {
+          "name": "Mohammadreza Pourreza",
+          "affiliation": "University of Alberta",
+          "is_corresponding": false
+        },
+        {
+          "name": "Davood Rafiei",
+          "affiliation": "University of Alberta",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "IntentGuard: SQL Recovery When the Initial Query Is Wrong",
+      "publication_date": "2026-12-23",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.38209",
+      "authors": [
+        {
+          "name": "Jiaheng Huang",
+          "affiliation": "NVIDIA Shenzhen , China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Dingfeng Wang",
+          "affiliation": "NVIDIA Shenzhen , China",
+          "is_corresponding": false
+        },
+        {
+          "name": "Huck Boon Soon",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "From scattered studies to model-ready global datasets: GRAND Explorer, a living community platform for soil nitrous oxide emissions research",
+      "publication_date": "2026-12-23",
+      "venue": "EarthArXiv (California Digital Library)",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://doi.org/10.31223/x50z5z",
+      "authors": [
+        {
+          "name": "Ryan Ackett",
+          "affiliation": "National Agricultural Library, University of Tennessee at Knoxville",
+          "is_corresponding": false
+        },
+        {
+          "name": "Debasish Saha",
+          "affiliation": "University of Tennessee at Knoxville",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+      "publication_date": "2026-12-23",
+      "venue": "arXiv",
+      "tags": [
+        "query-optimization",
+        "LLM-DB"
+      ],
+      "relevance_score": 4,
+      "url": "https://arxiv.org/abs/2612.38503",
+      "authors": [
+        {
+          "name": "Ashwin Gerard Colaco",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sarvesh Pandey",
+          "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        },
+        {
+          "name": "Vishal Chakraborty",
+          "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        },
+        {
+          "name": "Sharad Mehrotra",
+          "affiliation": "University of California, Irvine",
+          "is_corresponding": false
+        }
+      ]
+    }
+  ]
+}
