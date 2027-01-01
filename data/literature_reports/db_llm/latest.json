@@ -16,64 +16,169 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2026-12-31",
+  "run_date": "2027-01-01",
   "scan_window": {
-    "start_date": "2026-12-24",
-    "end_date": "2026-12-31"
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-01"
   },
   "summary": {
-    "openalex_works_fetched": 1246,
-    "watchlist_matches": 24,
-    "new_researchers_added": 5,
-    "existing_researchers_updated": 3,
+    "openalex_works_fetched": 1290,
+    "watchlist_matches": 18,
+    "new_researchers_added": 1,
+    "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
     "papers_mapped_to_site_entries": 9,
-    "skipped_due_to_score": 993,
-    "skipped_due_to_venue": 25,
-    "skipped_due_to_focus": 204,
-    "skipped_due_to_institution": 15,
-    "skipped_due_to_role": 9
+    "skipped_due_to_score": 1054,
+    "skipped_due_to_venue": 27,
+    "skipped_due_to_focus": 191,
+    "skipped_due_to_institution": 9,
+    "skipped_due_to_role": 15
   },
   "new_researchers": [
     {
-      "name": "Emily Fox",
-      "institution": "Stanford University",
+      "name": "Renata Borovica‐Gajic",
+      "institution": "University of Melbourne",
       "tags": [
-        "text-to-SQL"
-      ]
-    },
-    {
-      "name": "David van Dijk",
-      "institution": "Yale University",
-      "tags": [
-        "knowledge-graph"
-      ]
-    },
-    {
-      "name": "Xuan Zhang",
-      "institution": "National University of Singapore",
-      "tags": [
-        "data-agents"
-      ]
-    },
-    {
-      "name": "Jian Du",
-      "institution": "Peking University",
-      "tags": [
-        "RAG"
-      ]
-    },
-    {
-      "name": "Yu Zhao",
-      "institution": "Zhejiang University",
-      "tags": [
-        "knowledge-graph",
-        "RAG"
+        "LLM-DB"
       ]
     }
   ],
   "papers": [
+    {
+      "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
+      "publication_date": "2026-12-30",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.47899",
+      "authors": [
+        {
+          "name": "Zihe Song",
+          "affiliation": "University of Illinois Chicago",
+          "is_corresponding": false
+        },
+        {
+          "name": "Wenting Zhao",
+          "affiliation": "Salesforce (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ye Liu",
+          "affiliation": "Salesforce (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Liangwei Yang",
+          "affiliation": "Salesforce (United States)",
+          "is_corresponding": false
+        },
+        {
+          "name": "Weizhi Zhang",
+          "affiliation": "University of Illinois Chicago",
+          "is_corresponding": false
+        },
+        {
+          "name": "Yuanjie Zhu",
+          "affiliation": "University of Illinois Chicago",
+          "is_corresponding": false
+        },
+        {
+          "name": "Philip S. Yu",
+          "affiliation": "University of Illinois Chicago",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "SQLAct: SQL as the Action Space for Web Agents",
+      "publication_date": "2026-12-30",
+      "venue": "arXiv",
+      "tags": [],
+      "relevance_score": 2,
+      "url": "https://arxiv.org/abs/2612.47759",
+      "authors": [
+        {
+          "name": "Renjie Liu",
+          "affiliation": "MIT Computer Science and Artificial Intelligence Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jinkun Lin",
+          "affiliation": "Cornell University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Ding Ding",
+          "affiliation": "New York University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Zhuohan Gu",
+          "affiliation": "MIT Computer Science and Artificial Intelligence Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jinyang Li",
+          "affiliation": "New York University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Michael J. Cafarella",
+          "affiliation": "MIT Computer Science and Artificial Intelligence Laboratory",
+          "is_corresponding": false
+        },
+        {
+          "name": "Samuel R. Madden",
+          "affiliation": "MIT Computer Science and Artificial Intelligence Laboratory",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis",
+      "publication_date": "2026-12-30",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.47733",
+      "authors": [
+        {
+          "name": "David Adams",
+          "affiliation": "The University of Melbourne",
+          "is_corresponding": false
+        },
+        {
+          "name": "Nir Lipovetzky",
+          "affiliation": "The University of Melbourne",
+          "is_corresponding": false
+        },
+        {
+          "name": "Renata Borovica‐Gajic",
+          "affiliation": "The University of Melbourne",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports",
+      "publication_date": "2026-12-29",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.46721",
+      "authors": [
+        {
+          "name": "Fabiano C. O. Rocha",
+          "affiliation": "Georgia Institute of Technology",
+          "is_corresponding": true
+        }
+      ]
+    },
     {
       "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
       "publication_date": "2026-12-29",
@@ -86,7 +191,7 @@
       "authors": [
         {
           "name": "Daanish Aleem Qureshi",
-          "affiliation": "Computational Biology and Biomedical Informatics , Yale University",
+          "affiliation": "Yale University",
           "is_corresponding": false
         },
         {
@@ -96,7 +201,7 @@
         },
         {
           "name": "Jenel Armstrong",
-          "affiliation": "Computational Biology and Biomedical Informatics , Yale University",
+          "affiliation": "Yale University",
           "is_corresponding": false
         },
         {
@@ -132,54 +237,33 @@
       ]
     },
     {
-      "title": "CHCVis: An Interactive Visual Analytics System for Multi-Source Cultural Heritage Cross-Validation",
+      "title": "Derivation-SQL: A Cost-Effective Graph-Based Framework for Text-to-SQL",
       "publication_date": "2026-12-29",
       "venue": "arXiv",
       "tags": [
-        "knowledge-graph",
-        "RAG"
+        "text-to-SQL"
       ],
-      "relevance_score": 4,
-      "url": "https://arxiv.org/abs/2612.45755",
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.46600",
       "authors": [
         {
-          "name": "Haozhong Liu",
-          "affiliation": "State Key Laboratory of Chemical Engineering, Zhejiang University",
+          "name": "Junxiang Jiang",
+          "affiliation": "Baptist University",
           "is_corresponding": false
         },
         {
-          "name": "Anzhen Li",
-          "affiliation": "State Key Laboratory of Chemical Engineering, Zhejiang University",
+          "name": "Longxu Sun",
+          "affiliation": "Baptist University",
           "is_corresponding": false
         },
         {
-          "name": "Tianqi Wang",
-          "affiliation": "State Key Laboratory of Chemical Engineering, Zhejiang University",
+          "name": "Xin Huang",
+          "affiliation": "Baptist University",
           "is_corresponding": false
         },
         {
-          "name": "Xiaoyan Gu",
-          "affiliation": "State Key Laboratory of Chemical Engineering, Zhejiang University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yixia Zheng",
-          "affiliation": "State Key Laboratory of Chemical Engineering, Zhejiang University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Huiru Chen",
-          "affiliation": "State Key Laboratory of Chemical Engineering, Zhejiang University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Wei Zhang",
-          "affiliation": "Zhejiang University of Science and Technology, Guiyang University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yu Zhao",
-          "affiliation": "Zhejiang University",
+          "name": "Jianliang Xu",
+          "affiliation": "Baptist University",
           "is_corresponding": false
         }
       ]
@@ -251,7 +335,7 @@
       "authors": [
         {
           "name": "Marawan Yakout",
-          "affiliation": "University of London , London , United Kingdom,",
+          "affiliation": "University of London",
           "is_corresponding": false
         },
         {
@@ -365,7 +449,7 @@
         },
         {
           "name": "Elif Balcıoğlu",
-          "affiliation": "Oracle (United States)",
+          "affiliation": "Oracle Zurich , Switzerland",
           "is_corresponding": false
         },
         {
@@ -643,424 +727,6 @@
         },
         {
           "name": "Alfred Ludwig",
-          "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "text-to-SQL",
-        "NL2SQL",
-        "schema-linking"
-      ],
-      "relevance_score": 5,
-      "url": "https://arxiv.org/abs/2612.40646",
-      "authors": [
-        {
-          "name": "Cheng Tianyu",
-          "affiliation": "Northwestern Polytechnical University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Qun Chen",
-          "affiliation": "Northwestern Polytechnical University",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "text-to-SQL"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.40621",
-      "authors": [
-        {
-          "name": "Cheng Tianyu",
-          "affiliation": "Northwestern Polytechnical University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Qun Chen",
-          "affiliation": "Northwestern Polytechnical University",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "query-optimization",
-        "knowledge-graph"
-      ],
-      "relevance_score": 4,
-      "url": "https://arxiv.org/abs/2612.40654",
-      "authors": [
-        {
-          "name": "Jyoti Leeka",
-          "affiliation": "Microsoft (United States)",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "text-to-SQL"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.41206",
-      "authors": [
-        {
-          "name": "Zhiyang Niu",
-          "affiliation": "Harbin Institute of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Shirong Cai",
-          "affiliation": "Harbin Institute of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Weinan Zhang",
-          "affiliation": "Harbin Institute of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Shuhan Qi",
-          "affiliation": "Harbin Institute of Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jiajia Zhang",
-          "affiliation": "Harbin Institute of Technology",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "REFINE: RAG-based LLM Framework for Network Configuration",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.41101",
-      "authors": [
-        {
-          "name": "Geovanny Palomino Roldan",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "V. S. Sai Rama Krishna Komanduri",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yao Sun",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Ziqian Dong",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Roberto Rojas‐Cessa",
-          "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "knowledge-graph",
-        "RAG",
-        "LLM-DB"
-      ],
-      "relevance_score": 5,
-      "url": "https://arxiv.org/abs/2612.40121",
-      "authors": [
-        {
-          "name": "Yeongji Noh",
-          "affiliation": "LG (South Korea)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Mintae Kim",
-          "affiliation": "LG (South Korea)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Youngsub Han",
-          "affiliation": "LG (South Korea)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Byoung-Ki Jeon",
-          "affiliation": "LG (South Korea)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sangyeob Lee",
-          "affiliation": "LG (South Korea)",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [],
-      "relevance_score": 2,
-      "url": "https://arxiv.org/abs/2612.40372",
-      "authors": [
-        {
-          "name": "Anantharaman Janakiraman",
-          "affiliation": "",
-          "is_corresponding": true
-        }
-      ]
-    },
-    {
-      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "RAG"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.41344",
-      "authors": [
-        {
-          "name": "Tyler Morris",
-          "affiliation": "University of Tennessee at Knoxville",
-          "is_corresponding": false
-        },
-        {
-          "name": "Carter Whitworth",
-          "affiliation": "University of Tennessee at Knoxville",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jennifer Lynn Martindale-Adams",
-          "affiliation": "University of Tennessee Health Science Center",
-          "is_corresponding": false
-        },
-        {
-          "name": "Linda Olivia Nichols",
-          "affiliation": "University of Tennessee Health Science Center",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sharon Bowland",
-          "affiliation": "University of Tennessee at Knoxville",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yunhe Feng",
-          "affiliation": "University of North Texas",
-          "is_corresponding": false
-        },
-        {
-          "name": "Xiaopeng Zhao",
-          "affiliation": "University of Mississippi",
-          "is_corresponding": false
-        },
-        {
-          "name": "Wenjun Zhou",
-          "affiliation": "University of Tennessee at Knoxville",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "text-to-SQL"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.41495",
-      "authors": [
-        {
-          "name": "Rongguang Wang",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Zheng Wang",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yewen Wang",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Tao Sheng",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sujith Ravi",
-          "affiliation": "",
-          "is_corresponding": false
-        },
-        {
-          "name": "Dan Roth",
-          "affiliation": "",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
-      "publication_date": "2026-12-24",
-      "venue": "arXiv",
-      "tags": [
-        "LLM-DB"
-      ],
-      "relevance_score": 3,
-      "url": "https://arxiv.org/abs/2612.40791",
-      "authors": [
-        {
-          "name": "Ren Iwayama",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Yuki Ikarashi",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Naoki Kurokawa",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "James N. Hilfiker",
-          "affiliation": "J.A. Woollam Company (United States)",
-          "is_corresponding": false
-        },
-        {
-          "name": "Takuya Matsui",
-          "affiliation": "Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hitoshi Sai",
-          "affiliation": "Renewable Energy Advanced Research Center, National Institute of Advanced Industrial Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Takumi Oka",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Takashi Koida",
-          "affiliation": "Research Institute for Energy Efficient Technologies, National Institute of Advanced Industrial Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Manuela Schiek",
-          "affiliation": "Johannes Kepler University of Linz",
-          "is_corresponding": false
-        },
-        {
-          "name": "Akihiro Baba",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Sota Kikuchi",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Kosei Kushida",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Issei Watanabe",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Shunsuke Banno",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Tomoya Ohashi",
-          "affiliation": "Gifu University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jiro Nishinaga",
-          "affiliation": "Waseda University",
-          "is_corresponding": false
-        },
-        {
-          "name": "Jyunya Takashima",
-          "affiliation": "J.A. Woollam Japan Co., Inc. , Fujibuilding 2F , 5-22-9 Ogikubo , Suginami-ku , Tokyo , 167-0051 , Japan",
-          "is_corresponding": false
-        },
-        {
-          "name": "Takuji Maekawa",
-          "affiliation": "ROHM",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hitoshi Tampo",
-          "affiliation": "Research Institute for Energy Efficient Technologies, National Institute of Advanced Industrial Science and Technology",
-          "is_corresponding": false
-        },
-        {
-          "name": "Takayuki Nagai",
-          "affiliation": "MDX Research Center for Element Strategy",
-          "is_corresponding": false
-        },
-        {
-          "name": "Kota Hanzawa",
-          "affiliation": "Institute of Integrated Research, Institute of Science Tokyo, Materials & Structures Laboratory",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hidenori Hiramatsu",
-          "affiliation": "Institute of Integrated Research, Institute of Science Tokyo, Materials & Structures Laboratory",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hideo Hosono",
-          "affiliation": "Korea University, MDX Research Center for Element Strategy",
-          "is_corresponding": false
-        },
-        {
-          "name": "Hiroyuki Fujiwara",
           "affiliation": "",
           "is_corresponding": false
         }
