@@ -16,35 +16,54 @@
     "schema linking sql",
     "rag sql"
   ],
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "scan_window": {
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-01"
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02"
   },
   "summary": {
-    "openalex_works_fetched": 1290,
-    "watchlist_matches": 18,
-    "new_researchers_added": 1,
+    "openalex_works_fetched": 1355,
+    "watchlist_matches": 20,
+    "new_researchers_added": 0,
     "existing_researchers_updated": 0,
     "industrial_members_added": 0,
     "industrial_members_updated": 0,
     "papers_mapped_to_site_entries": 9,
-    "skipped_due_to_score": 1054,
-    "skipped_due_to_venue": 27,
-    "skipped_due_to_focus": 191,
-    "skipped_due_to_institution": 9,
+    "skipped_due_to_score": 1107,
+    "skipped_due_to_venue": 31,
+    "skipped_due_to_focus": 197,
+    "skipped_due_to_institution": 11,
     "skipped_due_to_role": 15
   },
-  "new_researchers": [
+  "new_researchers": [],
+  "papers": [
     {
-      "name": "Renata Borovica‐Gajic",
-      "institution": "University of Melbourne",
+      "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+      "publication_date": "2026-12-31",
+      "venue": "arXiv",
       "tags": [
         "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.49539",
+      "authors": [
+        {
+          "name": "Wuchao Liu",
+          "affiliation": "Tongji University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Jihong Guan",
+          "affiliation": "Tongji University",
+          "is_corresponding": false
+        },
+        {
+          "name": "Shuigeng Zhou",
+          "affiliation": "Fudan University",
+          "is_corresponding": false
+        }
       ]
-    }
-  ],
-  "papers": [
+    },
     {
       "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
       "publication_date": "2026-12-30",
@@ -136,6 +155,28 @@
       ]
     },
     {
+      "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
+      "publication_date": "2026-12-30",
+      "venue": "arXiv",
+      "tags": [
+        "RAG"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.48582",
+      "authors": [
+        {
+          "name": "Wenqi Jiang",
+          "affiliation": "",
+          "is_corresponding": false
+        },
+        {
+          "name": "Qi Wen",
+          "affiliation": "",
+          "is_corresponding": false
+        }
+      ]
+    },
+    {
       "title": "From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis",
       "publication_date": "2026-12-30",
       "venue": "arXiv",
@@ -159,6 +200,23 @@
           "name": "Renata Borovica‐Gajic",
           "affiliation": "The University of Melbourne",
           "is_corresponding": false
+        }
+      ]
+    },
+    {
+      "title": "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
+      "publication_date": "2026-12-30",
+      "venue": "arXiv",
+      "tags": [
+        "LLM-DB"
+      ],
+      "relevance_score": 3,
+      "url": "https://arxiv.org/abs/2612.48313",
+      "authors": [
+        {
+          "name": "Mutian Hong",
+          "affiliation": "Westlake University",
+          "is_corresponding": true
         }
       ]
     },
@@ -641,44 +699,6 @@
         {
           "name": "Bei Yu",
           "affiliation": "The Hong Kong University of Science and Technology (Guangzhou)",
-          "is_corresponding": false
-        }
-      ]
-    },
-    {
-      "title": "FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research",
-      "publication_date": "2026-12-26",
-      "venue": "arXiv",
-      "tags": [
-        "knowledge-graph",
-        "RAG"
-      ],
-      "relevance_score": 4,
-      "url": "https://arxiv.org/abs/2612.42468",
-      "authors": [
-        {
-          "name": "Xiangru Wang",
-          "affiliation": "China University of Petroleum, Beijing",
-          "is_corresponding": false
-        },
-        {
-          "name": "Xuan Zhou",
-          "affiliation": "China University of Petroleum, Beijing",
-          "is_corresponding": false
-        },
-        {
-          "name": "Runfa Zhao",
-          "affiliation": "China University of Petroleum, Beijing",
-          "is_corresponding": false
-        },
-        {
-          "name": "Chunming Xu",
-          "affiliation": "China University of Petroleum, Beijing",
-          "is_corresponding": false
-        },
-        {
-          "name": "Tianhang Zhou",
-          "affiliation": "China University of Petroleum, Beijing",
           "is_corresponding": false
         }
       ]
